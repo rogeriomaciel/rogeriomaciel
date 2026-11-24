@@ -25,6 +25,9 @@ Consulte `/rogerio/core/cle-memory/conhecimento/fabrica-produtos/guardrails.md`:
   }
   ```
 - 🛑 **Contorno Amigo da Impressora:** Linhas pretas nítidas de 2px a 3px, sem fundos pretos chapados que esgotem a tinta do comprador.
+- 🛑 **Line Art Real Obrigatório:** Proibido o uso de emojis ou desenhos simplórios. Imagens de colorir DEVEM seguir o padrão:
+  > *"A children's coloring book page of [CENA] with cute cartoon characters and animals. Clean black-and-white line art, thick bold outlines, pure white background, no shading, no grayscale, no colors, no gradients, strictly black line art ready for a child to color with crayons, high resolution, A4 vertical aspect ratio."*
+
 
 ---
 
