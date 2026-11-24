@@ -3,7 +3,7 @@ import { join } from "path";
 
 const OUT_DIR = "/rogerio/core/rogeriomaciel/output/ebook-com-desenhos-biblicos-infantis-pra-colorir";
 
-// AS 24 HISTÓRIAS BÍBLICAS COM ILUSTRAÇÕES ÚNICAS E 100% FIÉIS AO TEXTO
+// TODAS AS 30 HISTÓRIAS BÍBLICAS COM ILUSTRAÇÕES ÚNICAS E 100% FIÉIS AO TEXTO
 const historias = [
   { id: 1, titulo: "A Criação do Mundo", ref: "Gênesis 1:1", texto: "No princípio, Deus criou o céu e a terra. Ele fez as estrelas brilhantes, o sol, a lua, as árvores com frutos e os animais. Deus fez tudo com muito amor para nós cuidarmos com carinho.", img: "01-criacao-do-mundo.jpg" },
   { id: 2, titulo: "A Arca de Noé", ref: "Gênesis 6:14", texto: "Deus protegeu Noé e sua família. Os animaizinhos entraram na grande arca de dois em dois: leõezinhos, girafas e elefantes. Deus sempre cumpre as Suas promessas de cuidado.", img: "02-arca-de-noe.jpg" },
@@ -24,11 +24,17 @@ const historias = [
   { id: 17, titulo: "Naamã Curado no Rio Jordão", ref: "2 Reis 5:14", texto: "Em obediência à Palavra de Deus, Naamã mergulhou no rio Jordão e ficou completamente curado e com a pele saudável, celebrando com alegria!", img: "17-naama-rio.jpg" },
   { id: 18, titulo: "Daniel na Cova dos Leões", ref: "Daniel 6:22", texto: "Daniel orava ao Senhor todos os dias. Quando o jogaram na cova dos leões famintos, Deus enviou um anjo que acalmou os leões, e eles dormiram mansinhos a noite toda!", img: "18-daniel-cova-leoes.jpg" },
   { id: 19, titulo: "Jonas e o Grande Peixe", ref: "Jonas 1:17", texto: "Jonas orou a Deus do fundo do coração no meio do mar. Deus enviou um grande peixe para resgatá-lo e levá-lo em segurança até a praia.", img: "19-jonas-peixe.jpg" },
-  { id: 20, titulo: "O Nascimento de Jesus na Manjedoura", ref: "Lucas 2:7", texto: "Maria envolveu o bebê Jesus em paninhos e o deitou com carinho numa manjedoura fofa de palha. Os animaizinhos e a grande estrela de Belém anunciaram que o Salvador havia chegado.", img: "21-nascimento-jesus.jpg" },
-  { id: 21, titulo: "O Batismo de Jesus", ref: "Mateus 3:16", texto: "Quando Jesus foi batizado por João Batista nas águas do rio Jordão, o céu se abriu e o Espírito Santo desceu suave como uma pombinha branca.", img: "24-batismo-jesus.jpg" },
-  { id: 22, titulo: "Jesus Acalma a Tempestade", ref: "Marcos 4:39", texto: "O vento soprava forte e as ondas batiam no barco. Os discípulos ficaram com medo, mas Jesus se levantou e disse ao mar: 'Silêncio! Acalme-se!'. E veio uma grande bonança.", img: "26-jesus-acalma-tempestade.jpg" },
-  { id: 23, titulo: "A Multiplicação dos Pães e Peixinhos", ref: "João 6:9", texto: "Um menininho generoso ofereceu o seu lanchinho para Jesus: cinco pãezinhos e dois peixinhos. Jesus agradeceu ao Pai e alimentou uma grande multidão!", img: "27-multiplicacao-paes-peixes.jpg" },
-  { id: 24, titulo: "O Bom Pastor e a Ovelhinha", ref: "Lucas 15:5", texto: "O Bom Pastor tinha cem ovelhas. Quando uma se perdeu, ele foi atrás até encontrá-la, a colocou com alegria sobre os ombros e a trouxe segura de volta para casa.", img: "28-bom-pastor-ovelhinha.jpg" }
+  { id: 20, titulo: "A Estrela de Belém e os Reis Magos", ref: "Mateus 2:2", texto: "Uma estrela brilhante surgiu no céu e guiou os sábios do Oriente pelo deserto para encontrar e presentear o Menino Jesus em Belém.", img: "20-estrela-belem.jpg" },
+  { id: 21, titulo: "O Nascimento de Jesus na Manjedoura", ref: "Lucas 2:7", texto: "Maria envolveu o bebê Jesus em paninhos e o deitou com carinho numa manjedoura fofa de palha. Os animaizinhos e a grande estrela de Belém anunciaram que o Salvador havia chegado.", img: "21-nascimento-jesus.jpg" },
+  { id: 22, titulo: "Os Pastores e o Coral de Anjos", ref: "Lucas 2:14", texto: "Na noite calma nos campos, um coral de anjos luminosos apareceu no céu cantando louvores aos pastores: 'Glória a Deus nas alturas e paz na terra!'.", img: "22-pastores-anjos.jpg" },
+  { id: 23, titulo: "Jesus na Carpintaria com José", ref: "Lucas 2:52", texto: "Jesus também foi criança! Ele ajudava com alegria e obediência o pai José na oficina de carpintaria, crescendo em sabedoria diante de Deus.", img: "23-menino-jesus-carpintaria.jpg" },
+  { id: 24, titulo: "O Batismo de Jesus", ref: "Mateus 3:16", texto: "Quando Jesus foi batizado por João Batista nas águas do rio Jordão, o céu se abriu e o Espírito Santo desceu suave como uma pombinha branca.", img: "24-batismo-jesus.jpg" },
+  { id: 25, titulo: "Jesus e a Pesca Maravilhosa", ref: "Lucas 5:6", texto: "Pedro passou a noite sem pescar nada. Quando obedeceu a Jesus e lançou a rede, ela veio tão cheia de peixinhos que quase arrebentou!", img: "25-pesca-maravilhosa.jpg" },
+  { id: 26, titulo: "Jesus Acalma a Tempestade", ref: "Marcos 4:39", texto: "O vento soprava forte e as ondas batiam no barco. Os discípulos ficaram com medo, mas Jesus se levantou e disse ao mar: 'Silêncio! Acalme-se!'. E veio uma grande bonança.", img: "26-jesus-acalma-tempestade.jpg" },
+  { id: 27, titulo: "A Multiplicação dos Pães e Peixinhos", ref: "João 6:9", texto: "Um menininho generoso ofereceu o seu lanchinho para Jesus: cinco pãezinhos e dois peixinhos. Jesus agradeceu ao Pai e alimentou uma grande multidão!", img: "27-multiplicacao-paes-peixes.jpg" },
+  { id: 28, titulo: "O Bom Pastor e a Ovelhinha", ref: "Lucas 15:5", texto: "O Bom Pastor tinha cem ovelhas. Quando uma se perdeu, ele foi atrás até encontrá-la, a colocou com alegria sobre os ombros e a trouxe segura de volta para casa.", img: "28-bom-pastor-ovelhinha.jpg" },
+  { id: 29, titulo: "Jesus Abençoa as Crianças", ref: "Marcos 10:14", texto: "Jesus abriu os braços com ternura e disse: 'Deixem vir a mim as crianças, porque delas é o Reino dos Céus'. Ele ama, abraça e protege cada criança.", img: "29-jesus-e-as-criancas.jpg" },
+  { id: 30, titulo: "A Ressurreição e a Esperança", ref: "Mateus 28:6", texto: "Na manhã ensolarada de domingo, a pedra do túmulo estava rolada e o anjo anunciou com alegria: 'Ele não está aqui, Ele ressuscitou!'. Jesus vive para sempre!", img: "30-ressurreicao-esperanca.jpg" }
 ];
 
 // GERAR O CADERNO PRINCIPAL (03-ebook.html)
