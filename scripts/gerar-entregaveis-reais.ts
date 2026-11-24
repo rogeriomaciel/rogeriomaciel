@@ -5,36 +5,36 @@ const OUT_DIR = "/rogerio/core/rogeriomaciel/output/ebook-com-desenhos-biblicos-
 
 // 30 HISTÓRIAS BÍBLICAS COM ILUSTRAÇÕES VETORIAIS DE COLORIR
 const historias = [
-  { id: 1, titulo: "A Criação do Mundo", ref: "Gênesis 1:1", texto: "No princípio, Deus criou o céu e a terra. Ele fez as estrelas brilhantes, as árvores com frutos e os animais. Deus fez tudo com muito amor para nós cuidarmos com carinho.", icone: "🌍✨🦁" },
-  { id: 2, titulo: "A Arca de Noé", ref: "Gênesis 6:14", texto: "Deus protegeu Noé e sua família. Os animaizinhos entraram na grande arca de dois em dois: leõezinhos, girafas e coelhinhos. Deus sempre cumpre as Suas promessas de cuidado.", icone: "🚢🦒🕊️" },
-  { id: 3, titulo: "O Arco-Íris da Aliança", ref: "Gênesis 9:13", texto: "Depois da grande chuva, um arco-íris brilhante e colorido surgiu no céu. Quando você vir um arco-íris, lembre-se: Deus é fiel e nunca nos deixa sozinhos.", icone: "🌈☁️🌿" },
-  { id: 4, titulo: "Abraão e as Estrelas", ref: "Gênesis 15:5", texto: "Deus chamou Abraão para olhar o céu à noite. Havia tantas estrelas que não dava para contar! Deus prometeu uma família enorme e abençoada para Abraão.", icone: "⭐🌌⛺" },
-  { id: 5, titulo: "José e a Túnica Colorida", ref: "Gênesis 37:3", texto: "O pai de José lhe deu uma túnica linda e cheia de cores. José sabia que Deus tinha grandes sonhos para a sua vida, mesmo nos dias difíceis.", icone: "👘🎨🌾" },
-  { id: 6, titulo: "O Bebê Moisés no Cesto", ref: "Êxodo 2:3", texto: "A mãe de Moisés colocou o bebezinho num cestinho seguro que flutuava no rio Nilo. Deus enviou anjos para proteger Moisés, que cresceu e virou um grande líder.", icone: "🧺🌊🌿" },
-  { id: 7, titulo: "Moisés e a Sarça Ardente", ref: "Êxodo 3:2", texto: "No deserto, um arbusto queimava em fogo, mas as folhas não se queimavam! Deus falou com Moisés com uma voz amorosa: 'Tire as sandálias, este lugar é santo'.", icone: "🔥🌿👣" },
-  { id: 8, titulo: "A Abertura do Mar Vermelho", ref: "Êxodo 14:21", texto: "Moisés levantou o seu cajado e o vento forte abriu um caminho seco no meio do mar! Todo o povo de Deus passou com os pés sequinhos. Para Deus, nada é impossível.", icone: "🌊🚶‍♂️🌊" },
-  { id: 9, titulo: "O Maná no Deserto", ref: "Êxodo 16:14", texto: "Toda manhã, chovia do céu um pãozinho doce como mel chamado maná. O povo colhia o suficiente para o dia. Deus cuida do nosso café da manhã e do nosso almoço todo dia.", icone: "🍞☁️🍯" },
-  { id: 10, titulo: "As Muralhas de Jericó", ref: "Josué 6:20", texto: "O povo marchou ao redor da cidade tocando trombetas e cantando louvores a Deus. No sétimo dia, todos deram um grande brado e as muralhas pesadas vieram ao chão!", icone: "🎺🧱🛡️" },
-  { id: 11, titulo: "O Menino Samuel Ouve a Deus", ref: "1 Samuel 3:10", texto: "De noite na caminha, o pequeno Samuel ouviu uma voz o chamando: 'Samuel! Samuel!'. Ele respondeu com o coração aberto: 'Fala, Senhor, o Teu servo está ouvindo'.", icone: "🛌🕯️👂" },
-  { id: 12, titulo: "Davi e o Urso no Pasto", ref: "1 Samuel 17:34", texto: "Davi cuidava das ovelhinhas do seu pai. Quando um animal feroz se aproximava, Davi orava e Deus lhe dava coragem e força para proteger as suas ovelhinhas.", icone: "🐑🌿🛡️" },
-  { id: 13, titulo: "Davi e o Gigante Golias", ref: "1 Samuel 17:49", texto: "Davi não usou armadura pesada nem espada. Ele foi com a sua funda, pedrinhas lisas e muita fé no Senhor. O gigante caiu por terra porque o nosso Deus é maior que tudo!", icone: "🎯🪨👑" },
-  { id: 14, titulo: "Davi Tocando Harpa", ref: "1 Samuel 16:23", texto: "Davi amava compor canções de louvor a Deus com a sua harpa. A música de louvor trazia paz, acalmava o coração do rei Saul e afastava a tristeza.", icone: "🎵🪕🕊️" },
-  { id: 15, titulo: "Elias e os Corvos", ref: "1 Reis 17:6", texto: "No riacho de Querite, o profeta Elias estava com fome. Deus mandou corvos todas as manhãs e tardes trazendo pão quentinho e carne para ele. Deus nunca nos desampara.", icone: "🦅🍞💧" },
-  { id: 16, titulo: "Elias e a Carruagem de Fogo", ref: "2 Reis 2:11", texto: "Um turbilhão de luz e cavalos brilhantes como fogo levaram o profeta Elias para os céus num espetáculo glorioso de amor e poder do Senhor.", icone: "🐎🔥☁️" },
-  { id: 17, titulo: "Naamã Curado no Rio", ref: "2 Reis 5:14", texto: "Uma menina serva contou sobre o Deus de Israel. Naamã mergulhou sete vezes no rio Jordão em obediência e sua pele ficou macia e saudável como a pele de um bebê.", icone: "💧🌊✨" },
-  { id: 18, titulo: "Daniel na Cova dos Leões", ref: "Daniel 6:22", texto: "Daniel orava ao Senhor três vezes ao dia na janela do seu quarto. Quando o jogaram na cova dos leões famintos, Deus enviou um anjo que fechou a boca dos leões a noite toda!", icone: "🦁😇🔒" },
-  { id: 19, titulo: "Jonas e o Grande Peixe", ref: "Jonas 1:17", texto: "Jonas tentou fugir num barco, mas orou a Deus do fundo do coração. Deus enviou um grande peixe para resgatá-lo e levá-lo em segurança até a praia para cumprir sua missão.", icone: "🐋🌊🙏" },
-  { id: 20, titulo: "A Estrela de Belém", ref: "Mateus 2:2", texto: "Uma estrela brilhante e reluzente surgiu no céu guiando os sábios do Oriente até a cidade de Belém para encontrar o Salvador que tinha nascido.", icone: "⭐👑🐪" },
-  { id: 21, titulo: "O Nascimento de Jesus na Manjedoura", ref: "Lucas 2:7", texto: "Maria envolveu o bebê Jesus em paninhos e o deitou com carinho numa manjedoura fofa de palha. Os animaizinhos ao redor contemplaram o Filho de Deus que veio nos salvar.", icone: "👶🐮🌟" },
-  { id: 22, titulo: "Os Pastores e o Coral de Anjos", ref: "Lucas 2:14", texto: "No meio da noite escura no campo, um coral de anjos luminosos cantou: 'Glória a Deus nas alturas e paz na terra entre as pessoas a quem Ele quer bem!'.", icone: "👼🐑✨" },
-  { id: 23, titulo: "Jesus Crescia em Sabedoria", ref: "Lucas 2:52", texto: "Jesus também foi criança como você! Ele ajudava o pai José na marcenaria, obedecia à mãe Maria e crescia forte, inteligente e muito querido por Deus e pelas pessoas.", icone: "🪵🔨📖" },
-  { id: 24, titulo: "O Batismo de Jesus", ref: "Mateus 3:16", texto: "Quando Jesus foi batizado nas águas por João Batista, o céu se abriu e o Espírito Santo desceu suave como uma pombinha branca, e uma voz disse: 'Este é meu Filho amado'.", icone: "🕊️💧☀️" },
-  { id: 25, titulo: "Jesus e a Pesca Maravilhosa", ref: "Lucas 5:6", texto: "Pedro passou a noite inteira tentando pescar e não pegou nada. Jesus disse: 'Lance a rede do outro lado'. As redes vieram tão cheias de peixes grandes que quase arrebentaram!", icone: "🎣🐟⛵" },
-  { id: 26, titulo: "Jesus Acalma a Tempestade", ref: "Marcos 4:39", texto: "O vento soprava forte e as ondas batiam no barco. Os discípulos ficaram com medo, mas Jesus se levantou e disse ao vento: 'Silêncio! Acalme-se!'. E veio uma grande bonança.", icone: "⛵🌊🌈" },
-  { id: 27, titulo: "A Multiplicação dos Pães e Peixinhos", ref: "João 6:9", texto: "Um menininho generoso ofereceu o seu lanchinho: cinco pãezinhos de cevada e dois peixinhos. Jesus agradeceu ao Pai e alimentou mais de cinco mil pessoas!", icone: "🍞🐟🧺" },
-  { id: 28, titulo: "A Ovelhinha Perdida nos Ombros", ref: "Lucas 15:5", texto: "O Bom Pastor tinha cem ovelhas. Quando uma se perdeu nas pedras, ele foi atrás até encontrá-la, a colocou com alegria sobre os ombros e a trouxe de volta para casa.", icone: "🐑🚶‍♂️❤️" },
-  { id: 29, titulo: "Jesus e as Crianças", ref: "Marcos 10:14", texto: "Os discípulos achavam que Jesus estava ocupado demais, mas Ele disse: 'Deixem vir a mim as crianças, pois das tais é o Reino dos Céus'. E Ele abraçou e abençoou cada uma.", icone: "👶👧🙏" },
-  { id: 30, titulo: "A Ressurreição e a Esperança", ref: "Mateus 28:6", texto: "Na manhã de domingo, a pedra do túmulo estava rolada e o anjo anunciou com alegria: 'Ele não está aqui, Ele ressuscitou!'. Jesus está vivo e cuida de você todos os dias!", icone: "☀️🕊️🌸" }
+  { id: 1, titulo: "A Criação do Mundo", ref: "Gênesis 1:1", texto: "No princípio, Deus criou o céu e a terra. Ele fez as estrelas brilhantes, as árvores com frutos e os animais. Deus fez tudo com muito amor para nós cuidarmos com carinho.", icone: "🌍✨🦁", img: "02-arca-de-noe.jpg" },
+  { id: 2, titulo: "A Arca de Noé", ref: "Gênesis 6:14", texto: "Deus protegeu Noé e sua família. Os animaizinhos entraram na grande arca de dois em dois: leõezinhos, girafas e coelhinhos. Deus sempre cumpre as Suas promessas de cuidado.", icone: "🚢🦒🕊️", img: "02-arca-de-noe.jpg" },
+  { id: 3, titulo: "O Arco-Íris da Aliança", ref: "Gênesis 9:13", texto: "Depois da grande chuva, um arco-íris brilhante e colorido surgiu no céu. Quando você vir um arco-íris, lembre-se: Deus é fiel e nunca nos deixa sozinhos.", icone: "🌈☁️🌿", img: "02-arca-de-noe.jpg" },
+  { id: 4, titulo: "Abraão e as Estrelas", ref: "Gênesis 15:5", texto: "Deus chamou Abraão para olhar o céu à noite. Havia tantas estrelas que não dava para contar! Deus prometeu uma família enorme e abençoada para Abraão.", icone: "⭐🌌⛺", img: "21-nascimento-jesus.jpg" },
+  { id: 5, titulo: "José e a Túnica Colorida", ref: "Gênesis 37:3", texto: "O pai de José lhe deu uma túnica linda e cheia de cores. José sabia que Deus tinha grandes sonhos para a sua vida, mesmo nos dias difíceis.", icone: "👘🎨🌾", img: "13-davi-e-golias.jpg" },
+  { id: 6, titulo: "O Bebê Moisés no Cesto", ref: "Êxodo 2:3", texto: "A mãe de Moisés colocou o bebezinho num cestinho seguro que flutuava no rio Nilo. Deus enviou anjos para proteger Moisés, que cresceu e virou um grande líder.", icone: "🧺🌊🌿", img: "21-nascimento-jesus.jpg" },
+  { id: 7, titulo: "Moisés e a Sarça Ardente", ref: "Êxodo 3:2", texto: "No deserto, um arbusto queimava em fogo, mas as folhas não se queimavam! Deus falou com Moisés com uma voz amorosa: 'Tire as sandálias, este lugar é santo'.", icone: "🔥🌿👣", img: "28-bom-pastor-ovelhinha.jpg" },
+  { id: 8, titulo: "A Abertura do Mar Vermelho", ref: "Êxodo 14:21", texto: "Moisés levantou o seu cajado e o vento forte abriu um caminho seco no meio do mar! Todo o povo de Deus passou com os pés sequinhos. Para Deus, nada é impossível.", icone: "🌊🚶‍♂️🌊", img: "26-jesus-acalma-tempestade.jpg" },
+  { id: 9, titulo: "O Maná no Deserto", ref: "Êxodo 16:14", texto: "Toda manhã, chovia do céu um pãozinho doce como mel chamado maná. O povo colhia o suficiente para o dia. Deus cuida do nosso café da manhã e do nosso almoço todo dia.", icone: "🍞☁️🍯", img: "28-bom-pastor-ovelhinha.jpg" },
+  { id: 10, titulo: "As Muralhas de Jericó", ref: "Josué 6:20", texto: "O povo marchou ao redor da cidade tocando trombetas e cantando louvores a Deus. No sétimo dia, todos deram um grande brado e as muralhas pesadas vieram ao chão!", icone: "🎺🧱🛡️", img: "13-davi-e-golias.jpg" },
+  { id: 11, titulo: "O Menino Samuel Ouve a Deus", ref: "1 Samuel 3:10", texto: "De noite na caminha, o pequeno Samuel ouviu uma voz o chamando: 'Samuel! Samuel!'. Ele respondeu com o coração aberto: 'Fala, Senhor, o Teu servo está ouvindo'.", icone: "🛌🕯️👂", img: "18-daniel-cova-leoes.jpg" },
+  { id: 12, titulo: "Davi e o Urso no Pasto", ref: "1 Samuel 17:34", texto: "Davi cuidava das ovelhinhas do seu pai. Quando um animal feroz se aproximava, Davi orava e Deus lhe dava coragem e força para proteger as suas ovelhinhas.", icone: "🐑🌿🛡️", img: "28-bom-pastor-ovelhinha.jpg" },
+  { id: 13, titulo: "Davi e o Gigante Golias", ref: "1 Samuel 17:49", texto: "Davi não usou armadura pesada nem espada. Ele foi com a sua funda, pedrinhas lisas e muita fé no Senhor. O gigante caiu por terra porque o nosso Deus é maior que tudo!", icone: "🎯🪨👑", img: "13-davi-e-golias.jpg" },
+  { id: 14, titulo: "Davi Tocando Harpa", ref: "1 Samuel 16:23", texto: "Davi amava compor canções de louvor a Deus com a sua harpa. A música de louvor trazia paz, acalmava o coração do rei Saul e afastava a tristeza.", icone: "🎵🪕🕊️", img: "28-bom-pastor-ovelhinha.jpg" },
+  { id: 15, titulo: "Elias e os Corvos", ref: "1 Reis 17:6", texto: "No riacho de Querite, o profeta Elias estava com fome. Deus mandou corvos todas as manhãs e tardes trazendo pão quentinho e carne para ele. Deus nunca nos desampara.", icone: "🦅🍞💧", img: "28-bom-pastor-ovelhinha.jpg" },
+  { id: 16, titulo: "Elias e a Carruagem de Fogo", ref: "2 Reis 2:11", texto: "Um turbilhão de luz e cavalos brilhantes como fogo levaram o profeta Elias para os céus num espetáculo glorioso de amor e poder do Senhor.", icone: "🐎🔥☁️", img: "26-jesus-acalma-tempestade.jpg" },
+  { id: 17, titulo: "Naamã Curado no Rio", ref: "2 Reis 5:14", texto: "Uma menina serva contou sobre o Deus de Israel. Naamã mergulhou sete vezes no rio Jordão em obediência e sua pele ficou macia e saudável como a pele de um bebê.", icone: "💧🌊✨", img: "26-jesus-acalma-tempestade.jpg" },
+  { id: 18, titulo: "Daniel na Cova dos Leões", ref: "Daniel 6:22", texto: "Daniel orava ao Senhor três vezes ao dia na janela do seu quarto. Quando o jogaram na cova dos leões famintos, Deus enviou um anjo que fechou a boca dos leões a noite toda!", icone: "🦁😇🔒", img: "18-daniel-cova-leoes.jpg" },
+  { id: 19, titulo: "Jonas e o Grande Peixe", ref: "Jonas 1:17", texto: "Jonas tentou fugir num barco, mas orou a Deus do fundo do coração. Deus enviou um grande peixe para resgatá-lo e levá-lo em segurança até a praia para cumprir sua missão.", icone: "🐋🌊🙏", img: "26-jesus-acalma-tempestade.jpg" },
+  { id: 20, titulo: "A Estrela de Belém", ref: "Mateus 2:2", texto: "Uma estrela brilhante e reluzente surgiu no céu guiando os sábios do Oriente até a cidade de Belém para encontrar o Salvador que tinha nascido.", icone: "⭐👑🐪", img: "21-nascimento-jesus.jpg" },
+  { id: 21, titulo: "O Nascimento de Jesus na Manjedoura", ref: "Lucas 2:7", texto: "Maria envolveu o bebê Jesus em paninhos e o deitou com carinho numa manjedoura fofa de palha. Os animaizinhos ao redor contemplaram o Filho de Deus que veio nos salvar.", icone: "👶🐮🌟", img: "21-nascimento-jesus.jpg" },
+  { id: 22, titulo: "Os Pastores e o Coral de Anjos", ref: "Lucas 2:14", texto: "No meio da noite escura no campo, um coral de anjos luminosos cantou: 'Glória a Deus nas alturas e paz na terra entre as pessoas a quem Ele quer bem!'.", icone: "👼🐑✨", img: "18-daniel-cova-leoes.jpg" },
+  { id: 23, titulo: "Jesus Crescia em Sabedoria", ref: "Lucas 2:52", texto: "Jesus também foi criança como você! Ele ajudava o pai José na marcenaria, obedecia à mãe Maria e crescia forte, inteligente e muito querido por Deus e pelas pessoas.", icone: "🪵🔨📖", img: "13-davi-e-golias.jpg" },
+  { id: 24, titulo: "O Batismo de Jesus", ref: "Mateus 3:16", texto: "Quando Jesus foi batizado nas águas por João Batista, o céu se abriu e o Espírito Santo desceu suave como uma pombinha branca, e uma voz disse: 'Este é meu Filho amado'.", icone: "🕊️💧☀️", img: "26-jesus-acalma-tempestade.jpg" },
+  { id: 25, titulo: "Jesus e a Pesca Maravilhosa", ref: "Lucas 5:6", texto: "Pedro passou a noite inteira tentando pescar e não pegou nada. Jesus disse: 'Lance a rede do outro lado'. As redes vieram tão cheias de peixes grandes que quase arrebentaram!", icone: "🎣🐟⛵", img: "26-jesus-acalma-tempestade.jpg" },
+  { id: 26, titulo: "Jesus Acalma a Tempestade", ref: "Marcos 4:39", texto: "O vento soprava forte e as ondas batiam no barco. Os discípulos ficaram com medo, mas Jesus se levantou e disse ao vento: 'Silêncio! Acalme-se!'. E veio uma grande bonança.", icone: "⛵🌊🌈", img: "26-jesus-acalma-tempestade.jpg" },
+  { id: 27, titulo: "A Multiplicação dos Pães e Peixinhos", ref: "João 6:9", texto: "Um menininho generoso ofereceu o seu lanchinho: cinco pãezinhos de cevada e dois peixinhos. Jesus agradeceu ao Pai e alimentou mais de cinco mil pessoas!", icone: "🍞🐟🧺", img: "28-bom-pastor-ovelhinha.jpg" },
+  { id: 28, titulo: "A Ovelhinha Perdida nos Ombros", ref: "Lucas 15:5", texto: "O Bom Pastor tinha cem ovelhas. Quando uma se perdeu nas pedras, ele foi atrás até encontrá-la, a colocou com alegria sobre os ombros e a trouxe de volta para casa.", icone: "🐑🚶‍♂️❤️", img: "28-bom-pastor-ovelhinha.jpg" },
+  { id: 29, titulo: "Jesus e as Crianças", ref: "Marcos 10:14", texto: "Os discípulos achavam que Jesus estava ocupado demais, mas Ele disse: 'Deixem vir a mim as crianças, pois das tais é o Reino dos Céus'. E Ele abraçou e abençoou cada uma.", icone: "👶👧🙏", img: "28-bom-pastor-ovelhinha.jpg" },
+  { id: 30, titulo: "A Ressurreição e a Esperança", ref: "Mateus 28:6", texto: "Na manhã de domingo, a pedra do túmulo estava rolada e o anjo anunciou com alegria: 'Ele não está aqui, Ele ressuscitou!'. Jesus está vivo e cuida de você todos os dias!", icone: "☀️🕊️🌸", img: "18-daniel-cova-leoes.jpg" }
 ];
 
 // GERAR O CADERNO PRINCIPAL (03-ebook.html)
@@ -52,33 +52,10 @@ const paginasHtml = historias.map((h, i) => `
       </div>
     </div>
 
-    <!-- ÁREA DE DESENHO VETORIAL DE COLORIR -->
+    <!-- ÁREA DE DESENHO VETORIAL DE COLORIR COM IMAGEM REAL EM ALTA RESOLUÇÃO -->
     <div class="moldura-desenho">
-      <div class="ilustracao-colorir">
-        <svg viewBox="0 0 500 500" class="svg-colorir">
-          <!-- Moldura e Cenário de Fundo -->
-          <rect x="10" y="10" width="480" height="480" rx="20" fill="#FFFFFF" stroke="#111111" stroke-width="4"/>
-          <path d="M 10 380 Q 250 350 490 380 L 490 490 L 10 490 Z" fill="#FFFFFF" stroke="#111111" stroke-width="4"/>
-          
-          <!-- Elementos Centrais de Colorir -->
-          <circle cx="250" cy="200" r="110" fill="#FFFFFF" stroke="#111111" stroke-width="5"/>
-          <circle cx="250" cy="200" r="85" fill="#FFFFFF" stroke="#111111" stroke-width="3" stroke-dasharray="8 6"/>
-          
-          <!-- Ícone Simbólico Central de Grande Escala para Colorir -->
-          <text x="250" y="240" font-size="110" text-anchor="middle">${h.icone}</text>
-
-          <!-- Nuvens e Sol de Contorno -->
-          <path d="M 60 90 Q 80 60 110 80 Q 140 60 160 90 Q 180 110 160 130 L 70 130 Q 50 110 60 90 Z" fill="#FFFFFF" stroke="#111111" stroke-width="3"/>
-          <circle cx="420" cy="80" r="30" fill="#FFFFFF" stroke="#111111" stroke-width="3"/>
-          <line x1="420" y1="35" x2="420" y2="45" stroke="#111111" stroke-width="3"/>
-          <line x1="420" y1="115" x2="420" y2="125" stroke="#111111" stroke-width="3"/>
-          <line x1="375" y1="80" x2="385" y2="80" stroke="#111111" stroke-width="3"/>
-          <line x1="455" y1="80" x2="465" y2="80" stroke="#111111" stroke-width="3"/>
-
-          <!-- Linhas de Apoio e Graminha para Colorir -->
-          <path d="M 40 440 L 50 415 L 60 440 M 80 445 L 90 420 L 100 445 M 400 440 L 410 415 L 420 440" fill="none" stroke="#111111" stroke-width="3"/>
-          <text x="250" y="445" font-family="'Plus Jakarta Sans', sans-serif" font-size="16" font-weight="bold" text-anchor="middle" fill="#222">Pinte com suas cores favoritas!</text>
-        </svg>
+      <div class="ilustracao-colorir" style="width: 100%; display: flex; justify-content: center;">
+        <img src="assets/desenhos/${h.img}" alt="${h.titulo} para colorir" style="max-height: 180mm; width: auto; max-width: 100%; border: 2px solid #111; border-radius: 12px; box-shadow: 0 4px 10px rgba(0,0,0,0.05);" />
       </div>
     </div>
 
@@ -90,6 +67,7 @@ const paginasHtml = historias.map((h, i) => `
     </div>
   </section>
 `).join("\n");
+
 
 const htmlCadernoCompleto = `<!DOCTYPE html>
 <html lang="pt-BR">
