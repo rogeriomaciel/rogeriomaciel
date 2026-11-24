@@ -4,6 +4,81 @@ import { join } from "path";
 const OUT_DIR = "/rogerio/core/rogeriomaciel/output/ebook-com-desenhos-biblicos-infantis-pra-colorir";
 
 // =========================================================
+// GERADOR MATEMÁTICO DE LABIRINTOS PERFEITOS (DFS BACKTRACKER)
+// Garante 100% de solucionabilidade com 1 caminho real + becos sem saída
+// =========================================================
+function gerarLabirintoSVG(cols: number, rows: number, seed: number, labelInicio: string, labelFim: string): string {
+  // Gerador pseudo-aleatório determinístico (para sempre gerar o mesmo labirinto perfeito)
+  let s = seed;
+  const rand = () => {
+    s = (s * 1664525 + 1013904223) % 4294967296;
+    return s / 4294967296;
+  };
+
+  type Cell = { visited: boolean; top: boolean; right: boolean; bottom: boolean; left: boolean };
+  const grid: Cell[][] = Array.from({ length: rows }, () =>
+    Array.from({ length: cols }, () => ({ visited: false, top: true, right: true, bottom: true, left: true }))
+  );
+
+  const stack: [number, number][] = [[0, 0]];
+  grid[0][0].visited = true;
+
+  while (stack.length > 0) {
+    const [r, c] = stack[stack.length - 1];
+    const neighbors: [number, number, string][] = [];
+    if (r > 0 && !grid[r - 1][c].visited) neighbors.push([r - 1, c, "top"]);
+    if (c < cols - 1 && !grid[r][c + 1].visited) neighbors.push([r, c + 1, "right"]);
+    if (r < rows - 1 && !grid[r + 1][c].visited) neighbors.push([r + 1, c, "bottom"]);
+    if (c > 0 && !grid[r][c - 1].visited) neighbors.push([r, c - 1, "left"]);
+
+    if (neighbors.length === 0) {
+      stack.pop();
+    } else {
+      const [nr, nc, dir] = neighbors[Math.floor(rand() * neighbors.length)];
+      if (dir === "top") { grid[r][c].top = false; grid[nr][nc].bottom = false; }
+      if (dir === "right") { grid[r][c].right = false; grid[nr][nc].left = false; }
+      if (dir === "bottom") { grid[r][c].bottom = false; grid[nr][nc].top = false; }
+      if (dir === "left") { grid[r][c].left = false; grid[nr][nc].right = false; }
+      grid[nr][nc].visited = true;
+      stack.push([nr, nc]);
+    }
+  }
+
+  // Abrir entrada no topo-esquerda e saída na base-direita
+  grid[0][0].left = false;
+  grid[rows - 1][cols - 1].right = false;
+
+  const cellSize = 38;
+  const padX = 35;
+  const padY = 45;
+  const width = cols * cellSize + padX * 2;
+  const height = rows * cellSize + padY * 2;
+
+  let lines = "";
+  for (let r = 0; r < rows; r++) {
+    for (let c = 0; c < cols; c++) {
+      const x = padX + c * cellSize;
+      const y = padY + r * cellSize;
+      const cell = grid[r][c];
+      if (cell.top) lines += `<line x1="${x}" y1="${y}" x2="${x + cellSize}" y2="${y}" stroke="#0f172a" stroke-width="4" stroke-linecap="round"/>`;
+      if (cell.right) lines += `<line x1="${x + cellSize}" y1="${y}" x2="${x + cellSize}" y2="${y + cellSize}" stroke="#0f172a" stroke-width="4" stroke-linecap="round"/>`;
+      if (cell.bottom) lines += `<line x1="${x}" y1="${y + cellSize}" x2="${x + cellSize}" y2="${y + cellSize}" stroke="#0f172a" stroke-width="4" stroke-linecap="round"/>`;
+      if (cell.left) lines += `<line x1="${x}" y1="${y}" x2="${x}" y2="${y + cellSize}" stroke="#0f172a" stroke-width="4" stroke-linecap="round"/>`;
+    }
+  }
+
+  return `
+  <svg viewBox="0 0 ${width} ${height}" class="svg-box">
+    <rect x="4" y="4" width="${width - 8}" height="${height - 8}" rx="18" fill="#ffffff" stroke="#e2e8f0" stroke-width="2"/>
+    <text x="${padX}" y="28" font-size="14" font-weight="800" fill="#059669">➔ ENTRADA: ${labelInicio}</text>
+    <path d="M ${padX - 18} ${padY + cellSize / 2} L ${padX - 4} ${padY + cellSize / 2}" stroke="#059669" stroke-width="4" stroke-linecap="round"/>
+    ${lines}
+    <path d="M ${padX + cols * cellSize + 4} ${padY + (rows - 0.5) * cellSize} L ${padX + cols * cellSize + 18} ${padY + (rows - 0.5) * cellSize}" stroke="#d97706" stroke-width="4" stroke-linecap="round"/>
+    <text x="${width - padX}" y="${height - 16}" font-size="14" font-weight="800" fill="#d97706" text-anchor="end">CHEGADA: ${labelFim} ★</text>
+  </svg>`;
+}
+
+// =========================================================
 // 1. BÔNUS #1: GUIA DE ATIVIDADES & LABIRINTOS (10 PÁGINAS)
 // =========================================================
 const cacaPalavras1 = [
@@ -74,19 +149,12 @@ const bonusLabirintosHtml = `<!DOCTYPE html>
     <!-- PÁG 1: LABIRINTO OVELHA PERDIDA -->
     <section class="page-a4">
       <div class="header-bonus">
-        <span class="tag-bonus">Página 1 • Labirinto Bíblico</span>
+        <span class="tag-bonus">Página 1 • Labirinto Bíblico (Nível 1: Fácil)</span>
         <h2 class="title-bonus">Ajude o Bom Pastor a Encontrar a Ovelhinha Perdida</h2>
         <p class="desc-bonus">Use o lápis para guiar o Pastor pelo caminho correto até resgatar sua ovelhinha!</p>
       </div>
       <div class="area-desafio">
-        <svg viewBox="0 0 500 500" class="svg-box">
-          <rect x="20" y="20" width="460" height="460" rx="16" fill="#fff" stroke="#0f172a" stroke-width="4"/>
-          <path d="M 60 70 L 440 70 L 440 430 L 60 430 L 60 130 L 380 130 L 380 370 L 120 370 L 120 190 L 320 190 L 320 310 L 180 310 L 180 250 L 250 250" fill="none" stroke="#0f172a" stroke-width="5" stroke-linecap="round"/>
-          <line x1="250" y1="70" x2="250" y2="105" stroke="#0f172a" stroke-width="5"/>
-          <line x1="150" y1="370" x2="150" y2="405" stroke="#0f172a" stroke-width="5"/>
-          <text x="40" y="55" font-size="16" font-weight="bold">INÍCIO: Pastor</text>
-          <text x="235" y="260" font-size="24" font-weight="bold">Ovelhinha!</text>
-        </svg>
+        ${gerarLabirintoSVG(8, 8, 101, "Bom Pastor", "Ovelhinha Perdida")}
       </div>
       <div class="footer-bonus"><span>Colorindo a Fé • Bônus #1</span><span>Página 1 de 10</span><span>Lucas 15:5</span></div>
     </section>
@@ -94,18 +162,12 @@ const bonusLabirintosHtml = `<!DOCTYPE html>
     <!-- PÁG 2: LABIRINTO ARCA DE NOÉ -->
     <section class="page-a4">
       <div class="header-bonus">
-        <span class="tag-bonus">Página 2 • Labirinto Bíblico</span>
+        <span class="tag-bonus">Página 2 • Labirinto Bíblico (Nível 2: Médio)</span>
         <h2 class="title-bonus">Guie os Animaizinhos até a Arca de Noé</h2>
         <p class="desc-bonus">A chuva vai começar! Trace a trilha segura levando o leãozinho e a girafa até a porta da Arca.</p>
       </div>
       <div class="area-desafio">
-        <svg viewBox="0 0 500 500" class="svg-box">
-          <rect x="20" y="20" width="460" height="460" rx="16" fill="#fff" stroke="#0f172a" stroke-width="4"/>
-          <path d="M 80 80 L 240 80 L 240 180 L 120 180 L 120 300 L 360 300 L 360 120 L 420 120 L 420 420 L 200 420 L 200 360" fill="none" stroke="#0f172a" stroke-width="5"/>
-          <path d="M 100 420 L 100 340 L 60 340" fill="none" stroke="#0f172a" stroke-width="5"/>
-          <text x="45" y="65" font-size="16" font-weight="bold">INÍCIO: Bichinhos</text>
-          <text x="345" y="455" font-size="16" font-weight="bold">CHEGADA: Arca de Noé</text>
-        </svg>
+        ${gerarLabirintoSVG(10, 10, 202, "Animaizinhos", "Arca de Noé")}
       </div>
       <div class="footer-bonus"><span>Colorindo a Fé • Bônus #1</span><span>Página 2 de 10</span><span>Gênesis 7:9</span></div>
     </section>
@@ -113,19 +175,12 @@ const bonusLabirintosHtml = `<!DOCTYPE html>
     <!-- PÁG 3: LABIRINTO ESTRELA DE BELÉM -->
     <section class="page-a4">
       <div class="header-bonus">
-        <span class="tag-bonus">Página 3 • Labirinto Bíblico</span>
+        <span class="tag-bonus">Página 3 • Labirinto Bíblico (Nível 3: Desafio)</span>
         <h2 class="title-bonus">O Caminho dos Reis Magos até Belém</h2>
-        <p class="desc-bonus">Siga a trilha iluminada pela Estrela de Belém evitando as dunas fechadas até encontrar a manjedoura.</p>
+        <p class="desc-bonus">Siga a trilha iluminada pela Estrela de Belém evitando os caminhos sem saída até encontrar a manjedoura.</p>
       </div>
       <div class="area-desafio">
-        <svg viewBox="0 0 500 500" class="svg-box">
-          <rect x="20" y="20" width="460" height="460" rx="16" fill="#fff" stroke="#0f172a" stroke-width="4"/>
-          <path d="M 60 120 L 400 120 L 400 220 L 160 220 L 160 320 L 420 320 L 420 430" fill="none" stroke="#0f172a" stroke-width="5"/>
-          <path d="M 280 120 L 280 175" fill="none" stroke="#0f172a" stroke-width="5"/>
-          <path d="M 80 220 L 80 420 L 320 420" fill="none" stroke="#0f172a" stroke-width="5"/>
-          <text x="45" y="100" font-size="16" font-weight="bold">INÍCIO: Reis Magos</text>
-          <text x="350" y="460" font-size="16" font-weight="bold">Belém!</text>
-        </svg>
+        ${gerarLabirintoSVG(12, 12, 303, "Reis Magos", "Manjedoura em Belém")}
       </div>
       <div class="footer-bonus"><span>Colorindo a Fé • Bônus #1</span><span>Página 3 de 10</span><span>Mateus 2:9</span></div>
     </section>
