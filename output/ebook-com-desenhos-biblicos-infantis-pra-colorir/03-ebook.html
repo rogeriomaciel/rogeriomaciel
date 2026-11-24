@@ -2,46 +2,1712 @@
 <html lang="pt-BR">
 <head>
   <meta charset="UTF-8">
-  <title>EBOOK-COM-DESENHOS-BIBLICOS-INFANTIS-PRA-COLORIR — Guia Oficial</title>
+  <title>Caderno de Colorir — Colorindo a Fé (30 Ilustrações Bíblicas)</title>
   <style>
-    @page { size: A4 portrait; margin: 20mm; }
-    body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; line-height: 1.6; color: #1e293b; max-width: 800px; margin: 0 auto; padding: 40px 20px; }
-    h1 { color: #0f172a; font-size: 26pt; margin-bottom: 8px; border-bottom: 2px solid #3b82f6; padding-bottom: 12px; }
-    h2 { color: #1e3a8a; font-size: 18pt; margin-top: 32px; border-bottom: 1px solid #e2e8f0; padding-bottom: 6px; }
-    h3 { color: #2563eb; font-size: 14pt; margin-top: 24px; }
-    p { margin-bottom: 14px; font-size: 11pt; }
-    ul, ol { margin-bottom: 16px; padding-left: 24px; font-size: 11pt; }
-    li { margin-bottom: 6px; }
-    .box-destaque { background: #f8fafc; border-left: 4px solid #3b82f6; padding: 14px 18px; margin: 20px 0; border-radius: 4px; }
-    .page-break { page-break-after: always; }
+    @page {
+      size: A4 portrait;
+      margin: 12mm 15mm;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+      color: #1e293b;
+      background: #f8fafc;
+      -webkit-print-color-adjust: exact;
+      print-color-adjust: exact;
+    }
+    .no-print {
+      background: #1e1b4b;
+      color: white;
+      padding: 16px;
+      text-align: center;
+      font-size: 14px;
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+    }
+    .no-print button {
+      background: #f59e0b;
+      color: #0f172a;
+      font-weight: 800;
+      border: none;
+      padding: 8px 20px;
+      border-radius: 9999px;
+      margin-left: 12px;
+      cursor: pointer;
+      font-size: 13px;
+    }
+    .container {
+      max-width: 820px;
+      margin: 0 auto;
+    }
+    .pagina-a4 {
+      background: white;
+      width: 100%;
+      min-height: 275mm;
+      padding: 15mm 15mm;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      border: 1px solid #e2e8f0;
+      margin-bottom: 20px;
+      box-shadow: 0 4px 6px -1px rgba(0,0,0,0.05);
+    }
+    .cabecalho-historia {
+      border-bottom: 2px dashed #cbd5e1;
+      padding-bottom: 12px;
+      margin-bottom: 14px;
+    }
+    .meta-tag {
+      font-size: 11px;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: #3b82f6;
+    }
+    .titulo-historia {
+      font-size: 24px;
+      font-weight: 800;
+      color: #0f172a;
+      margin: 4px 0 8px 0;
+    }
+    .leitura-pais {
+      display: flex;
+      align-items: flex-start;
+      gap: 10px;
+      background: #f8fafc;
+      border-left: 3px solid #f59e0b;
+      padding: 10px 14px;
+      border-radius: 8px;
+    }
+    .icone-leitura { font-size: 20px; }
+    .texto-leitura strong { font-size: 12px; color: #b45309; display: block; margin-bottom: 2px; }
+    .texto-leitura p { font-size: 12px; line-height: 1.5; color: #334155; }
+    
+    .moldura-desenho {
+      flex: 1;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      margin: 10px 0;
+    }
+    .svg-colorir {
+      width: 100%;
+      max-height: 175mm;
+    }
+    .rodape-pagina {
+      border-top: 1px solid #e2e8f0;
+      padding-top: 8px;
+      display: flex;
+      justify-content: space-between;
+      font-size: 10px;
+      color: #64748b;
+      font-weight: 500;
+    }
+
     @media print {
-      body { padding: 0; }
-      .no-print { display: none; }
+      body { background: white; }
+      .no-print { display: none !important; }
+      .pagina-a4 {
+        border: none;
+        margin: 0;
+        padding: 0;
+        box-shadow: none;
+        page-break-after: always;
+        height: 275mm;
+      }
+      .page-break { page-break-after: always; }
     }
   </style>
 </head>
 <body>
-  <div class="no-print" style="background: #e0e7ff; padding: 12px; border-radius: 6px; margin-bottom: 30px; text-align: center;">
-    <strong>💡 Dica de Impressão:</strong> Pressione <code>Ctrl + P</code> ou <code>Cmd + P</code> para salvar este e-book em PDF perfeito com folhas A4.
+  <div class="no-print">
+    <span>🖨️ <strong>Caderno Pronto Para Impressão Doméstica:</strong> Pressione <code>Ctrl + P</code> (ou toque em Imprimir) e selecione folha A4.</span>
+    <button onclick="window.print()">Imprimir Agora (PDF)</button>
   </div>
-  <div class="box-destaque">
-    <h1>EBOOK COM DESENHOS BIBLICOS INFANTIS PRA COLORIR</h1>
-    <p><em>Edição Oficial — Fábrica de Produtos Digitais</em></p>
-  </div>
-  <div>
-    <h2>E-book: **Colorindo a Fé**  </h2>*Desenhos bíblicos infantis + histórias que transformam a hora da coloração em aprendizado espiritual.*  </p><p>---</p><p>#<h2>**Capa**  </h2>**Título:** Colorindo a Fé  
-**Subtítulo:** O Método “Arco-de-Cores da Palavra” para ensinar histórias bíblicas enquanto seu filho se diverte colorindo.  </p><p>---</p><p>#<h2>**Sumário**  </h2>1. Introdução: Por que colorir pode ser mais que diversão?  
-2. Capítulo 1: O Diagnóstico do Erro Comum  
-3. Capítulo 2: O Mecanismo Único Explicado  
-4. Capítulo 3: Plano de Ação em 4 Etapas  
-5. Capítulo 4: Dúvidas e Obstáculos Superados  
-6. Checklist Final Destacável de Aplicação Prática  </p><p>---</p><p>#<h2>**Introdução**  </h2>Queridos pais e cuidadores,  </p><p>Você já percebeu como as crianças adoram colorir? É uma atividade que prende a atenção, estimula a criatividade e traz alegria. Mas e se eu te disser que essa simples atividade pode se transformar em uma ferramenta poderosa para ensinar valores cristãos e histórias bíblicas?  </p><p>**Colorindo a Fé** não é apenas mais um livro de colorir. É um método cuidadosamente desenvolvido para ajudar seu filho a aprender enquanto se diverte. Em 30 dias, ele memorizará 5 histórias bíblicas-chave, desenvolverá coordenação motora e criatividade, e ainda fortalecerá sua fé.  </p><p>Este e-book foi criado para pais como você, que buscam atividades educativas e significativas para seus filhos. Vamos juntos transformar a hora da coloração em um momento de aprendizado espiritual?  </p><p>---</p><p>#<h2>**Capítulo 1: O Diagnóstico do Erro Comum**  </h2>##<h2>O Problema dos Desenhos Genéricos  </h2>Muitos livros de colorir infantis são genéricos, com desenhos desconectados de qualquer propósito educativo. Isso faz com que a atividade se torne apenas um passatempo, perdendo o potencial de ensinar algo valioso.  </p><p>##<h2>O Papel que Rasga  </h2>Outro problema comum é o uso de papel de baixa qualidade, que rasga facilmente e frustra a criança, diminuindo seu interesse pela atividade.  </p><p>##<h2>A Falta de Contexto Bíblico  </h2>Sem uma narrativa associada, as ilustrações perdem o poder de transmitir mensagens bíblicas profundas.  </p><p>---</p><p>#<h2>**Capítulo 2: O Mecanismo Único Explicado**  </h2>##<h2>O Método “Arco-de-Cores da Palavra”  </h2>Este método foi desenvolvido para resolver os problemas acima e garantir que a atividade seja educativa e divertida. Ele consiste em 3 passos:  </p><p>1. **Narrativa Curta**  
-   Cada ilustração vem acompanhada de um texto de 150 palavras que conta uma história bíblica de forma simples e envolvente.  </p><p>2. **Ilustração Vetorizada**  
-   As ilustrações foram criadas com linhas grossas para evitar rasgos e facilitar a coloração.  </p><p>3. **Guia de Cores Guiado**  
-   Cada cor está associada a um valor cristão (ex.: azul = fé, verde = esperança), ajudando a criança a internalizar esses conceitos enquanto colore.  </p><p>---</p><p>#<h2>**Capítulo 3: Plano de Ação em 4 Etapas**  </h2>##<h2>Etapa 1: Escolha a História  </h2>Selecione uma das 30 histórias bíblicas disponíveis no livro.  </p><p>##<h2>Etapa 2: Leia a Narrativa  </h2>Leia o texto de 150 palavras para seu filho antes de começar a colorir.  </p><p>##<h2>Etapa 3: Colorir com Propósito  </h2>Use o guia de cores para associar cada cor a um valor cristão.  </p><p>##<h2>Etapa 4: Revisão e Conversa  </h2>Após a coloração, converse com seu filho sobre a história e os valores aprendidos.  </p><p>---</p><p>#<h2>**Capítulo 4: Dúvidas e Obstáculos Superados**  </h2>##<h2>“Meu filho não gosta de colorir.”  </h2>Experimente começar com histórias que ele já conhece e gosta, como a Arca de Noé ou Davi e Golias.  </p><p>##<h2>“O papel ainda rasga.”  </h2>Use papel A4 de maior gramatura para imprimir as ilustrações.  </p><p>##<h2>“Não sei como explicar os valores cristãos.”  </h2>O guia de cores está aqui para ajudar! Cada cor vem com uma explicação simples e direta.  </p><p>---</p><p>#<h2>**Checklist Final Destacável de Aplicação Prática**  </h2>✅ Escolha uma história bíblica para começar.  
-✅ Leia a narrativa de 150 palavras para seu filho.  
-✅ Use o guia de cores para associar cada cor a um valor cristão.  
-✅ Converse sobre a história e os valores aprendidos após a coloração.  </p><p>---</p><p>**Transforme a hora da coloração em um momento de aprendizado espiritual com o Método “Arco-de-Cores da Palavra”.**  </p><p>Baixe agora e comece hoje mesmo!  </p><p>---</p><p>Este e-book foi escrito com carinho e atenção aos detalhes, garantindo que cada página seja útil e prática para você e seu filho. Vamos juntos colorir a fé!
+
+  <div class="container">
+    <!-- CAPA DO CADERNO -->
+    <section class="pagina-a4 page-break" style="justify-content: center; text-align: center; border: 4px solid #0f172a; padding: 30mm 20mm;">
+      <div style="font-size: 50px; margin-bottom: 20px;">🕊️🎨✨</div>
+      <span style="font-size: 14px; text-transform: uppercase; letter-spacing: 0.15em; font-weight: 800; color: #b45309;">Edição Oficial para Famílias</span>
+      <h1 style="font-size: 42px; font-weight: 900; color: #0f172a; margin: 12px 0 16px 0; line-height: 1.1;">COLORINDO A FÉ</h1>
+      <p style="font-size: 18px; color: #334155; max-width: 500px; margin: 0 auto 30px auto; line-height: 1.5;">
+        30 Ilustrações Bíblicas em Traço Anti-Rasgo com Histórias de 1 Minuto para Pintar e Memorizar no Culto
+      </p>
+
+      <div style="border: 2px dashed #94a3b8; border-radius: 16px; padding: 20px; max-width: 400px; margin: 0 auto 30px auto; background: #fafafa;">
+        <span style="font-size: 12px; color: #64748b; display: block; margin-bottom: 6px;">Este caderno pertence ao pequeno(a):</span>
+        <div style="border-bottom: 2px solid #0f172a; height: 30px; margin: 10px 20px;"></div>
+      </div>
+
+      <div style="font-size: 12px; color: #64748b; line-height: 1.6;">
+        Instruções para os pais: Imprima em folha de sulfite comum A4. Leve giz de cera ou lápis de cor para o culto. Antes da mensagem, leia o texto de apoio baixinho e deixe a criança colorir em paz.
+      </div>
+    </section>
+
+    <!-- AS 30 PÁGINAS DE COLORIR -->
+    
+  <section class="pagina-a4 page-break">
+    <div class="cabecalho-historia">
+      <div class="meta-tag">Passagem #1 • Gênesis 1:1</div>
+      <h2 class="titulo-historia">A Criação do Mundo</h2>
+      <div class="leitura-pais">
+        <span class="icone-leitura">📖</span>
+        <div class="texto-leitura">
+          <strong>Historinha de 1 Minuto para os Pais:</strong>
+          <p>No princípio, Deus criou o céu e a terra. Ele fez as estrelas brilhantes, as árvores com frutos e os animais. Deus fez tudo com muito amor para nós cuidarmos com carinho.</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- ÁREA DE DESENHO VETORIAL DE COLORIR -->
+    <div class="moldura-desenho">
+      <div class="ilustracao-colorir">
+        <svg viewBox="0 0 500 500" class="svg-colorir">
+          <!-- Moldura e Cenário de Fundo -->
+          <rect x="10" y="10" width="480" height="480" rx="20" fill="#FFFFFF" stroke="#111111" stroke-width="4"/>
+          <path d="M 10 380 Q 250 350 490 380 L 490 490 L 10 490 Z" fill="#FFFFFF" stroke="#111111" stroke-width="4"/>
+          
+          <!-- Elementos Centrais de Colorir -->
+          <circle cx="250" cy="200" r="110" fill="#FFFFFF" stroke="#111111" stroke-width="5"/>
+          <circle cx="250" cy="200" r="85" fill="#FFFFFF" stroke="#111111" stroke-width="3" stroke-dasharray="8 6"/>
+          
+          <!-- Ícone Simbólico Central de Grande Escala para Colorir -->
+          <text x="250" y="240" font-size="110" text-anchor="middle">🌍✨🦁</text>
+
+          <!-- Nuvens e Sol de Contorno -->
+          <path d="M 60 90 Q 80 60 110 80 Q 140 60 160 90 Q 180 110 160 130 L 70 130 Q 50 110 60 90 Z" fill="#FFFFFF" stroke="#111111" stroke-width="3"/>
+          <circle cx="420" cy="80" r="30" fill="#FFFFFF" stroke="#111111" stroke-width="3"/>
+          <line x1="420" y1="35" x2="420" y2="45" stroke="#111111" stroke-width="3"/>
+          <line x1="420" y1="115" x2="420" y2="125" stroke="#111111" stroke-width="3"/>
+          <line x1="375" y1="80" x2="385" y2="80" stroke="#111111" stroke-width="3"/>
+          <line x1="455" y1="80" x2="465" y2="80" stroke="#111111" stroke-width="3"/>
+
+          <!-- Linhas de Apoio e Graminha para Colorir -->
+          <path d="M 40 440 L 50 415 L 60 440 M 80 445 L 90 420 L 100 445 M 400 440 L 410 415 L 420 440" fill="none" stroke="#111111" stroke-width="3"/>
+          <text x="250" y="445" font-family="'Plus Jakarta Sans', sans-serif" font-size="16" font-weight="bold" text-anchor="middle" fill="#222">Pinte com suas cores favoritas!</text>
+        </svg>
+      </div>
+    </div>
+
+    <!-- RODAPÉ DA PÁGINA -->
+    <div class="rodape-pagina">
+      <span>Colorindo a Fé • Edição Família</span>
+      <span>Página 1 de 30</span>
+      <span>“Ensina a criança no caminho em que deve andar” (Pv 22:6)</span>
+    </div>
+  </section>
+
+
+  <section class="pagina-a4 page-break">
+    <div class="cabecalho-historia">
+      <div class="meta-tag">Passagem #2 • Gênesis 6:14</div>
+      <h2 class="titulo-historia">A Arca de Noé</h2>
+      <div class="leitura-pais">
+        <span class="icone-leitura">📖</span>
+        <div class="texto-leitura">
+          <strong>Historinha de 1 Minuto para os Pais:</strong>
+          <p>Deus protegeu Noé e sua família. Os animaizinhos entraram na grande arca de dois em dois: leõezinhos, girafas e coelhinhos. Deus sempre cumpre as Suas promessas de cuidado.</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- ÁREA DE DESENHO VETORIAL DE COLORIR -->
+    <div class="moldura-desenho">
+      <div class="ilustracao-colorir">
+        <svg viewBox="0 0 500 500" class="svg-colorir">
+          <!-- Moldura e Cenário de Fundo -->
+          <rect x="10" y="10" width="480" height="480" rx="20" fill="#FFFFFF" stroke="#111111" stroke-width="4"/>
+          <path d="M 10 380 Q 250 350 490 380 L 490 490 L 10 490 Z" fill="#FFFFFF" stroke="#111111" stroke-width="4"/>
+          
+          <!-- Elementos Centrais de Colorir -->
+          <circle cx="250" cy="200" r="110" fill="#FFFFFF" stroke="#111111" stroke-width="5"/>
+          <circle cx="250" cy="200" r="85" fill="#FFFFFF" stroke="#111111" stroke-width="3" stroke-dasharray="8 6"/>
+          
+          <!-- Ícone Simbólico Central de Grande Escala para Colorir -->
+          <text x="250" y="240" font-size="110" text-anchor="middle">🚢🦒🕊️</text>
+
+          <!-- Nuvens e Sol de Contorno -->
+          <path d="M 60 90 Q 80 60 110 80 Q 140 60 160 90 Q 180 110 160 130 L 70 130 Q 50 110 60 90 Z" fill="#FFFFFF" stroke="#111111" stroke-width="3"/>
+          <circle cx="420" cy="80" r="30" fill="#FFFFFF" stroke="#111111" stroke-width="3"/>
+          <line x1="420" y1="35" x2="420" y2="45" stroke="#111111" stroke-width="3"/>
+          <line x1="420" y1="115" x2="420" y2="125" stroke="#111111" stroke-width="3"/>
+          <line x1="375" y1="80" x2="385" y2="80" stroke="#111111" stroke-width="3"/>
+          <line x1="455" y1="80" x2="465" y2="80" stroke="#111111" stroke-width="3"/>
+
+          <!-- Linhas de Apoio e Graminha para Colorir -->
+          <path d="M 40 440 L 50 415 L 60 440 M 80 445 L 90 420 L 100 445 M 400 440 L 410 415 L 420 440" fill="none" stroke="#111111" stroke-width="3"/>
+          <text x="250" y="445" font-family="'Plus Jakarta Sans', sans-serif" font-size="16" font-weight="bold" text-anchor="middle" fill="#222">Pinte com suas cores favoritas!</text>
+        </svg>
+      </div>
+    </div>
+
+    <!-- RODAPÉ DA PÁGINA -->
+    <div class="rodape-pagina">
+      <span>Colorindo a Fé • Edição Família</span>
+      <span>Página 2 de 30</span>
+      <span>“Ensina a criança no caminho em que deve andar” (Pv 22:6)</span>
+    </div>
+  </section>
+
+
+  <section class="pagina-a4 page-break">
+    <div class="cabecalho-historia">
+      <div class="meta-tag">Passagem #3 • Gênesis 9:13</div>
+      <h2 class="titulo-historia">O Arco-Íris da Aliança</h2>
+      <div class="leitura-pais">
+        <span class="icone-leitura">📖</span>
+        <div class="texto-leitura">
+          <strong>Historinha de 1 Minuto para os Pais:</strong>
+          <p>Depois da grande chuva, um arco-íris brilhante e colorido surgiu no céu. Quando você vir um arco-íris, lembre-se: Deus é fiel e nunca nos deixa sozinhos.</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- ÁREA DE DESENHO VETORIAL DE COLORIR -->
+    <div class="moldura-desenho">
+      <div class="ilustracao-colorir">
+        <svg viewBox="0 0 500 500" class="svg-colorir">
+          <!-- Moldura e Cenário de Fundo -->
+          <rect x="10" y="10" width="480" height="480" rx="20" fill="#FFFFFF" stroke="#111111" stroke-width="4"/>
+          <path d="M 10 380 Q 250 350 490 380 L 490 490 L 10 490 Z" fill="#FFFFFF" stroke="#111111" stroke-width="4"/>
+          
+          <!-- Elementos Centrais de Colorir -->
+          <circle cx="250" cy="200" r="110" fill="#FFFFFF" stroke="#111111" stroke-width="5"/>
+          <circle cx="250" cy="200" r="85" fill="#FFFFFF" stroke="#111111" stroke-width="3" stroke-dasharray="8 6"/>
+          
+          <!-- Ícone Simbólico Central de Grande Escala para Colorir -->
+          <text x="250" y="240" font-size="110" text-anchor="middle">🌈☁️🌿</text>
+
+          <!-- Nuvens e Sol de Contorno -->
+          <path d="M 60 90 Q 80 60 110 80 Q 140 60 160 90 Q 180 110 160 130 L 70 130 Q 50 110 60 90 Z" fill="#FFFFFF" stroke="#111111" stroke-width="3"/>
+          <circle cx="420" cy="80" r="30" fill="#FFFFFF" stroke="#111111" stroke-width="3"/>
+          <line x1="420" y1="35" x2="420" y2="45" stroke="#111111" stroke-width="3"/>
+          <line x1="420" y1="115" x2="420" y2="125" stroke="#111111" stroke-width="3"/>
+          <line x1="375" y1="80" x2="385" y2="80" stroke="#111111" stroke-width="3"/>
+          <line x1="455" y1="80" x2="465" y2="80" stroke="#111111" stroke-width="3"/>
+
+          <!-- Linhas de Apoio e Graminha para Colorir -->
+          <path d="M 40 440 L 50 415 L 60 440 M 80 445 L 90 420 L 100 445 M 400 440 L 410 415 L 420 440" fill="none" stroke="#111111" stroke-width="3"/>
+          <text x="250" y="445" font-family="'Plus Jakarta Sans', sans-serif" font-size="16" font-weight="bold" text-anchor="middle" fill="#222">Pinte com suas cores favoritas!</text>
+        </svg>
+      </div>
+    </div>
+
+    <!-- RODAPÉ DA PÁGINA -->
+    <div class="rodape-pagina">
+      <span>Colorindo a Fé • Edição Família</span>
+      <span>Página 3 de 30</span>
+      <span>“Ensina a criança no caminho em que deve andar” (Pv 22:6)</span>
+    </div>
+  </section>
+
+
+  <section class="pagina-a4 page-break">
+    <div class="cabecalho-historia">
+      <div class="meta-tag">Passagem #4 • Gênesis 15:5</div>
+      <h2 class="titulo-historia">Abraão e as Estrelas</h2>
+      <div class="leitura-pais">
+        <span class="icone-leitura">📖</span>
+        <div class="texto-leitura">
+          <strong>Historinha de 1 Minuto para os Pais:</strong>
+          <p>Deus chamou Abraão para olhar o céu à noite. Havia tantas estrelas que não dava para contar! Deus prometeu uma família enorme e abençoada para Abraão.</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- ÁREA DE DESENHO VETORIAL DE COLORIR -->
+    <div class="moldura-desenho">
+      <div class="ilustracao-colorir">
+        <svg viewBox="0 0 500 500" class="svg-colorir">
+          <!-- Moldura e Cenário de Fundo -->
+          <rect x="10" y="10" width="480" height="480" rx="20" fill="#FFFFFF" stroke="#111111" stroke-width="4"/>
+          <path d="M 10 380 Q 250 350 490 380 L 490 490 L 10 490 Z" fill="#FFFFFF" stroke="#111111" stroke-width="4"/>
+          
+          <!-- Elementos Centrais de Colorir -->
+          <circle cx="250" cy="200" r="110" fill="#FFFFFF" stroke="#111111" stroke-width="5"/>
+          <circle cx="250" cy="200" r="85" fill="#FFFFFF" stroke="#111111" stroke-width="3" stroke-dasharray="8 6"/>
+          
+          <!-- Ícone Simbólico Central de Grande Escala para Colorir -->
+          <text x="250" y="240" font-size="110" text-anchor="middle">⭐🌌⛺</text>
+
+          <!-- Nuvens e Sol de Contorno -->
+          <path d="M 60 90 Q 80 60 110 80 Q 140 60 160 90 Q 180 110 160 130 L 70 130 Q 50 110 60 90 Z" fill="#FFFFFF" stroke="#111111" stroke-width="3"/>
+          <circle cx="420" cy="80" r="30" fill="#FFFFFF" stroke="#111111" stroke-width="3"/>
+          <line x1="420" y1="35" x2="420" y2="45" stroke="#111111" stroke-width="3"/>
+          <line x1="420" y1="115" x2="420" y2="125" stroke="#111111" stroke-width="3"/>
+          <line x1="375" y1="80" x2="385" y2="80" stroke="#111111" stroke-width="3"/>
+          <line x1="455" y1="80" x2="465" y2="80" stroke="#111111" stroke-width="3"/>
+
+          <!-- Linhas de Apoio e Graminha para Colorir -->
+          <path d="M 40 440 L 50 415 L 60 440 M 80 445 L 90 420 L 100 445 M 400 440 L 410 415 L 420 440" fill="none" stroke="#111111" stroke-width="3"/>
+          <text x="250" y="445" font-family="'Plus Jakarta Sans', sans-serif" font-size="16" font-weight="bold" text-anchor="middle" fill="#222">Pinte com suas cores favoritas!</text>
+        </svg>
+      </div>
+    </div>
+
+    <!-- RODAPÉ DA PÁGINA -->
+    <div class="rodape-pagina">
+      <span>Colorindo a Fé • Edição Família</span>
+      <span>Página 4 de 30</span>
+      <span>“Ensina a criança no caminho em que deve andar” (Pv 22:6)</span>
+    </div>
+  </section>
+
+
+  <section class="pagina-a4 page-break">
+    <div class="cabecalho-historia">
+      <div class="meta-tag">Passagem #5 • Gênesis 37:3</div>
+      <h2 class="titulo-historia">José e a Túnica Colorida</h2>
+      <div class="leitura-pais">
+        <span class="icone-leitura">📖</span>
+        <div class="texto-leitura">
+          <strong>Historinha de 1 Minuto para os Pais:</strong>
+          <p>O pai de José lhe deu uma túnica linda e cheia de cores. José sabia que Deus tinha grandes sonhos para a sua vida, mesmo nos dias difíceis.</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- ÁREA DE DESENHO VETORIAL DE COLORIR -->
+    <div class="moldura-desenho">
+      <div class="ilustracao-colorir">
+        <svg viewBox="0 0 500 500" class="svg-colorir">
+          <!-- Moldura e Cenário de Fundo -->
+          <rect x="10" y="10" width="480" height="480" rx="20" fill="#FFFFFF" stroke="#111111" stroke-width="4"/>
+          <path d="M 10 380 Q 250 350 490 380 L 490 490 L 10 490 Z" fill="#FFFFFF" stroke="#111111" stroke-width="4"/>
+          
+          <!-- Elementos Centrais de Colorir -->
+          <circle cx="250" cy="200" r="110" fill="#FFFFFF" stroke="#111111" stroke-width="5"/>
+          <circle cx="250" cy="200" r="85" fill="#FFFFFF" stroke="#111111" stroke-width="3" stroke-dasharray="8 6"/>
+          
+          <!-- Ícone Simbólico Central de Grande Escala para Colorir -->
+          <text x="250" y="240" font-size="110" text-anchor="middle">👘🎨🌾</text>
+
+          <!-- Nuvens e Sol de Contorno -->
+          <path d="M 60 90 Q 80 60 110 80 Q 140 60 160 90 Q 180 110 160 130 L 70 130 Q 50 110 60 90 Z" fill="#FFFFFF" stroke="#111111" stroke-width="3"/>
+          <circle cx="420" cy="80" r="30" fill="#FFFFFF" stroke="#111111" stroke-width="3"/>
+          <line x1="420" y1="35" x2="420" y2="45" stroke="#111111" stroke-width="3"/>
+          <line x1="420" y1="115" x2="420" y2="125" stroke="#111111" stroke-width="3"/>
+          <line x1="375" y1="80" x2="385" y2="80" stroke="#111111" stroke-width="3"/>
+          <line x1="455" y1="80" x2="465" y2="80" stroke="#111111" stroke-width="3"/>
+
+          <!-- Linhas de Apoio e Graminha para Colorir -->
+          <path d="M 40 440 L 50 415 L 60 440 M 80 445 L 90 420 L 100 445 M 400 440 L 410 415 L 420 440" fill="none" stroke="#111111" stroke-width="3"/>
+          <text x="250" y="445" font-family="'Plus Jakarta Sans', sans-serif" font-size="16" font-weight="bold" text-anchor="middle" fill="#222">Pinte com suas cores favoritas!</text>
+        </svg>
+      </div>
+    </div>
+
+    <!-- RODAPÉ DA PÁGINA -->
+    <div class="rodape-pagina">
+      <span>Colorindo a Fé • Edição Família</span>
+      <span>Página 5 de 30</span>
+      <span>“Ensina a criança no caminho em que deve andar” (Pv 22:6)</span>
+    </div>
+  </section>
+
+
+  <section class="pagina-a4 page-break">
+    <div class="cabecalho-historia">
+      <div class="meta-tag">Passagem #6 • Êxodo 2:3</div>
+      <h2 class="titulo-historia">O Bebê Moisés no Cesto</h2>
+      <div class="leitura-pais">
+        <span class="icone-leitura">📖</span>
+        <div class="texto-leitura">
+          <strong>Historinha de 1 Minuto para os Pais:</strong>
+          <p>A mãe de Moisés colocou o bebezinho num cestinho seguro que flutuava no rio Nilo. Deus enviou anjos para proteger Moisés, que cresceu e virou um grande líder.</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- ÁREA DE DESENHO VETORIAL DE COLORIR -->
+    <div class="moldura-desenho">
+      <div class="ilustracao-colorir">
+        <svg viewBox="0 0 500 500" class="svg-colorir">
+          <!-- Moldura e Cenário de Fundo -->
+          <rect x="10" y="10" width="480" height="480" rx="20" fill="#FFFFFF" stroke="#111111" stroke-width="4"/>
+          <path d="M 10 380 Q 250 350 490 380 L 490 490 L 10 490 Z" fill="#FFFFFF" stroke="#111111" stroke-width="4"/>
+          
+          <!-- Elementos Centrais de Colorir -->
+          <circle cx="250" cy="200" r="110" fill="#FFFFFF" stroke="#111111" stroke-width="5"/>
+          <circle cx="250" cy="200" r="85" fill="#FFFFFF" stroke="#111111" stroke-width="3" stroke-dasharray="8 6"/>
+          
+          <!-- Ícone Simbólico Central de Grande Escala para Colorir -->
+          <text x="250" y="240" font-size="110" text-anchor="middle">🧺🌊🌿</text>
+
+          <!-- Nuvens e Sol de Contorno -->
+          <path d="M 60 90 Q 80 60 110 80 Q 140 60 160 90 Q 180 110 160 130 L 70 130 Q 50 110 60 90 Z" fill="#FFFFFF" stroke="#111111" stroke-width="3"/>
+          <circle cx="420" cy="80" r="30" fill="#FFFFFF" stroke="#111111" stroke-width="3"/>
+          <line x1="420" y1="35" x2="420" y2="45" stroke="#111111" stroke-width="3"/>
+          <line x1="420" y1="115" x2="420" y2="125" stroke="#111111" stroke-width="3"/>
+          <line x1="375" y1="80" x2="385" y2="80" stroke="#111111" stroke-width="3"/>
+          <line x1="455" y1="80" x2="465" y2="80" stroke="#111111" stroke-width="3"/>
+
+          <!-- Linhas de Apoio e Graminha para Colorir -->
+          <path d="M 40 440 L 50 415 L 60 440 M 80 445 L 90 420 L 100 445 M 400 440 L 410 415 L 420 440" fill="none" stroke="#111111" stroke-width="3"/>
+          <text x="250" y="445" font-family="'Plus Jakarta Sans', sans-serif" font-size="16" font-weight="bold" text-anchor="middle" fill="#222">Pinte com suas cores favoritas!</text>
+        </svg>
+      </div>
+    </div>
+
+    <!-- RODAPÉ DA PÁGINA -->
+    <div class="rodape-pagina">
+      <span>Colorindo a Fé • Edição Família</span>
+      <span>Página 6 de 30</span>
+      <span>“Ensina a criança no caminho em que deve andar” (Pv 22:6)</span>
+    </div>
+  </section>
+
+
+  <section class="pagina-a4 page-break">
+    <div class="cabecalho-historia">
+      <div class="meta-tag">Passagem #7 • Êxodo 3:2</div>
+      <h2 class="titulo-historia">Moisés e a Sarça Ardente</h2>
+      <div class="leitura-pais">
+        <span class="icone-leitura">📖</span>
+        <div class="texto-leitura">
+          <strong>Historinha de 1 Minuto para os Pais:</strong>
+          <p>No deserto, um arbusto queimava em fogo, mas as folhas não se queimavam! Deus falou com Moisés com uma voz amorosa: 'Tire as sandálias, este lugar é santo'.</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- ÁREA DE DESENHO VETORIAL DE COLORIR -->
+    <div class="moldura-desenho">
+      <div class="ilustracao-colorir">
+        <svg viewBox="0 0 500 500" class="svg-colorir">
+          <!-- Moldura e Cenário de Fundo -->
+          <rect x="10" y="10" width="480" height="480" rx="20" fill="#FFFFFF" stroke="#111111" stroke-width="4"/>
+          <path d="M 10 380 Q 250 350 490 380 L 490 490 L 10 490 Z" fill="#FFFFFF" stroke="#111111" stroke-width="4"/>
+          
+          <!-- Elementos Centrais de Colorir -->
+          <circle cx="250" cy="200" r="110" fill="#FFFFFF" stroke="#111111" stroke-width="5"/>
+          <circle cx="250" cy="200" r="85" fill="#FFFFFF" stroke="#111111" stroke-width="3" stroke-dasharray="8 6"/>
+          
+          <!-- Ícone Simbólico Central de Grande Escala para Colorir -->
+          <text x="250" y="240" font-size="110" text-anchor="middle">🔥🌿👣</text>
+
+          <!-- Nuvens e Sol de Contorno -->
+          <path d="M 60 90 Q 80 60 110 80 Q 140 60 160 90 Q 180 110 160 130 L 70 130 Q 50 110 60 90 Z" fill="#FFFFFF" stroke="#111111" stroke-width="3"/>
+          <circle cx="420" cy="80" r="30" fill="#FFFFFF" stroke="#111111" stroke-width="3"/>
+          <line x1="420" y1="35" x2="420" y2="45" stroke="#111111" stroke-width="3"/>
+          <line x1="420" y1="115" x2="420" y2="125" stroke="#111111" stroke-width="3"/>
+          <line x1="375" y1="80" x2="385" y2="80" stroke="#111111" stroke-width="3"/>
+          <line x1="455" y1="80" x2="465" y2="80" stroke="#111111" stroke-width="3"/>
+
+          <!-- Linhas de Apoio e Graminha para Colorir -->
+          <path d="M 40 440 L 50 415 L 60 440 M 80 445 L 90 420 L 100 445 M 400 440 L 410 415 L 420 440" fill="none" stroke="#111111" stroke-width="3"/>
+          <text x="250" y="445" font-family="'Plus Jakarta Sans', sans-serif" font-size="16" font-weight="bold" text-anchor="middle" fill="#222">Pinte com suas cores favoritas!</text>
+        </svg>
+      </div>
+    </div>
+
+    <!-- RODAPÉ DA PÁGINA -->
+    <div class="rodape-pagina">
+      <span>Colorindo a Fé • Edição Família</span>
+      <span>Página 7 de 30</span>
+      <span>“Ensina a criança no caminho em que deve andar” (Pv 22:6)</span>
+    </div>
+  </section>
+
+
+  <section class="pagina-a4 page-break">
+    <div class="cabecalho-historia">
+      <div class="meta-tag">Passagem #8 • Êxodo 14:21</div>
+      <h2 class="titulo-historia">A Abertura do Mar Vermelho</h2>
+      <div class="leitura-pais">
+        <span class="icone-leitura">📖</span>
+        <div class="texto-leitura">
+          <strong>Historinha de 1 Minuto para os Pais:</strong>
+          <p>Moisés levantou o seu cajado e o vento forte abriu um caminho seco no meio do mar! Todo o povo de Deus passou com os pés sequinhos. Para Deus, nada é impossível.</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- ÁREA DE DESENHO VETORIAL DE COLORIR -->
+    <div class="moldura-desenho">
+      <div class="ilustracao-colorir">
+        <svg viewBox="0 0 500 500" class="svg-colorir">
+          <!-- Moldura e Cenário de Fundo -->
+          <rect x="10" y="10" width="480" height="480" rx="20" fill="#FFFFFF" stroke="#111111" stroke-width="4"/>
+          <path d="M 10 380 Q 250 350 490 380 L 490 490 L 10 490 Z" fill="#FFFFFF" stroke="#111111" stroke-width="4"/>
+          
+          <!-- Elementos Centrais de Colorir -->
+          <circle cx="250" cy="200" r="110" fill="#FFFFFF" stroke="#111111" stroke-width="5"/>
+          <circle cx="250" cy="200" r="85" fill="#FFFFFF" stroke="#111111" stroke-width="3" stroke-dasharray="8 6"/>
+          
+          <!-- Ícone Simbólico Central de Grande Escala para Colorir -->
+          <text x="250" y="240" font-size="110" text-anchor="middle">🌊🚶‍♂️🌊</text>
+
+          <!-- Nuvens e Sol de Contorno -->
+          <path d="M 60 90 Q 80 60 110 80 Q 140 60 160 90 Q 180 110 160 130 L 70 130 Q 50 110 60 90 Z" fill="#FFFFFF" stroke="#111111" stroke-width="3"/>
+          <circle cx="420" cy="80" r="30" fill="#FFFFFF" stroke="#111111" stroke-width="3"/>
+          <line x1="420" y1="35" x2="420" y2="45" stroke="#111111" stroke-width="3"/>
+          <line x1="420" y1="115" x2="420" y2="125" stroke="#111111" stroke-width="3"/>
+          <line x1="375" y1="80" x2="385" y2="80" stroke="#111111" stroke-width="3"/>
+          <line x1="455" y1="80" x2="465" y2="80" stroke="#111111" stroke-width="3"/>
+
+          <!-- Linhas de Apoio e Graminha para Colorir -->
+          <path d="M 40 440 L 50 415 L 60 440 M 80 445 L 90 420 L 100 445 M 400 440 L 410 415 L 420 440" fill="none" stroke="#111111" stroke-width="3"/>
+          <text x="250" y="445" font-family="'Plus Jakarta Sans', sans-serif" font-size="16" font-weight="bold" text-anchor="middle" fill="#222">Pinte com suas cores favoritas!</text>
+        </svg>
+      </div>
+    </div>
+
+    <!-- RODAPÉ DA PÁGINA -->
+    <div class="rodape-pagina">
+      <span>Colorindo a Fé • Edição Família</span>
+      <span>Página 8 de 30</span>
+      <span>“Ensina a criança no caminho em que deve andar” (Pv 22:6)</span>
+    </div>
+  </section>
+
+
+  <section class="pagina-a4 page-break">
+    <div class="cabecalho-historia">
+      <div class="meta-tag">Passagem #9 • Êxodo 16:14</div>
+      <h2 class="titulo-historia">O Maná no Deserto</h2>
+      <div class="leitura-pais">
+        <span class="icone-leitura">📖</span>
+        <div class="texto-leitura">
+          <strong>Historinha de 1 Minuto para os Pais:</strong>
+          <p>Toda manhã, chovia do céu um pãozinho doce como mel chamado maná. O povo colhia o suficiente para o dia. Deus cuida do nosso café da manhã e do nosso almoço todo dia.</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- ÁREA DE DESENHO VETORIAL DE COLORIR -->
+    <div class="moldura-desenho">
+      <div class="ilustracao-colorir">
+        <svg viewBox="0 0 500 500" class="svg-colorir">
+          <!-- Moldura e Cenário de Fundo -->
+          <rect x="10" y="10" width="480" height="480" rx="20" fill="#FFFFFF" stroke="#111111" stroke-width="4"/>
+          <path d="M 10 380 Q 250 350 490 380 L 490 490 L 10 490 Z" fill="#FFFFFF" stroke="#111111" stroke-width="4"/>
+          
+          <!-- Elementos Centrais de Colorir -->
+          <circle cx="250" cy="200" r="110" fill="#FFFFFF" stroke="#111111" stroke-width="5"/>
+          <circle cx="250" cy="200" r="85" fill="#FFFFFF" stroke="#111111" stroke-width="3" stroke-dasharray="8 6"/>
+          
+          <!-- Ícone Simbólico Central de Grande Escala para Colorir -->
+          <text x="250" y="240" font-size="110" text-anchor="middle">🍞☁️🍯</text>
+
+          <!-- Nuvens e Sol de Contorno -->
+          <path d="M 60 90 Q 80 60 110 80 Q 140 60 160 90 Q 180 110 160 130 L 70 130 Q 50 110 60 90 Z" fill="#FFFFFF" stroke="#111111" stroke-width="3"/>
+          <circle cx="420" cy="80" r="30" fill="#FFFFFF" stroke="#111111" stroke-width="3"/>
+          <line x1="420" y1="35" x2="420" y2="45" stroke="#111111" stroke-width="3"/>
+          <line x1="420" y1="115" x2="420" y2="125" stroke="#111111" stroke-width="3"/>
+          <line x1="375" y1="80" x2="385" y2="80" stroke="#111111" stroke-width="3"/>
+          <line x1="455" y1="80" x2="465" y2="80" stroke="#111111" stroke-width="3"/>
+
+          <!-- Linhas de Apoio e Graminha para Colorir -->
+          <path d="M 40 440 L 50 415 L 60 440 M 80 445 L 90 420 L 100 445 M 400 440 L 410 415 L 420 440" fill="none" stroke="#111111" stroke-width="3"/>
+          <text x="250" y="445" font-family="'Plus Jakarta Sans', sans-serif" font-size="16" font-weight="bold" text-anchor="middle" fill="#222">Pinte com suas cores favoritas!</text>
+        </svg>
+      </div>
+    </div>
+
+    <!-- RODAPÉ DA PÁGINA -->
+    <div class="rodape-pagina">
+      <span>Colorindo a Fé • Edição Família</span>
+      <span>Página 9 de 30</span>
+      <span>“Ensina a criança no caminho em que deve andar” (Pv 22:6)</span>
+    </div>
+  </section>
+
+
+  <section class="pagina-a4 page-break">
+    <div class="cabecalho-historia">
+      <div class="meta-tag">Passagem #10 • Josué 6:20</div>
+      <h2 class="titulo-historia">As Muralhas de Jericó</h2>
+      <div class="leitura-pais">
+        <span class="icone-leitura">📖</span>
+        <div class="texto-leitura">
+          <strong>Historinha de 1 Minuto para os Pais:</strong>
+          <p>O povo marchou ao redor da cidade tocando trombetas e cantando louvores a Deus. No sétimo dia, todos deram um grande brado e as muralhas pesadas vieram ao chão!</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- ÁREA DE DESENHO VETORIAL DE COLORIR -->
+    <div class="moldura-desenho">
+      <div class="ilustracao-colorir">
+        <svg viewBox="0 0 500 500" class="svg-colorir">
+          <!-- Moldura e Cenário de Fundo -->
+          <rect x="10" y="10" width="480" height="480" rx="20" fill="#FFFFFF" stroke="#111111" stroke-width="4"/>
+          <path d="M 10 380 Q 250 350 490 380 L 490 490 L 10 490 Z" fill="#FFFFFF" stroke="#111111" stroke-width="4"/>
+          
+          <!-- Elementos Centrais de Colorir -->
+          <circle cx="250" cy="200" r="110" fill="#FFFFFF" stroke="#111111" stroke-width="5"/>
+          <circle cx="250" cy="200" r="85" fill="#FFFFFF" stroke="#111111" stroke-width="3" stroke-dasharray="8 6"/>
+          
+          <!-- Ícone Simbólico Central de Grande Escala para Colorir -->
+          <text x="250" y="240" font-size="110" text-anchor="middle">🎺🧱🛡️</text>
+
+          <!-- Nuvens e Sol de Contorno -->
+          <path d="M 60 90 Q 80 60 110 80 Q 140 60 160 90 Q 180 110 160 130 L 70 130 Q 50 110 60 90 Z" fill="#FFFFFF" stroke="#111111" stroke-width="3"/>
+          <circle cx="420" cy="80" r="30" fill="#FFFFFF" stroke="#111111" stroke-width="3"/>
+          <line x1="420" y1="35" x2="420" y2="45" stroke="#111111" stroke-width="3"/>
+          <line x1="420" y1="115" x2="420" y2="125" stroke="#111111" stroke-width="3"/>
+          <line x1="375" y1="80" x2="385" y2="80" stroke="#111111" stroke-width="3"/>
+          <line x1="455" y1="80" x2="465" y2="80" stroke="#111111" stroke-width="3"/>
+
+          <!-- Linhas de Apoio e Graminha para Colorir -->
+          <path d="M 40 440 L 50 415 L 60 440 M 80 445 L 90 420 L 100 445 M 400 440 L 410 415 L 420 440" fill="none" stroke="#111111" stroke-width="3"/>
+          <text x="250" y="445" font-family="'Plus Jakarta Sans', sans-serif" font-size="16" font-weight="bold" text-anchor="middle" fill="#222">Pinte com suas cores favoritas!</text>
+        </svg>
+      </div>
+    </div>
+
+    <!-- RODAPÉ DA PÁGINA -->
+    <div class="rodape-pagina">
+      <span>Colorindo a Fé • Edição Família</span>
+      <span>Página 10 de 30</span>
+      <span>“Ensina a criança no caminho em que deve andar” (Pv 22:6)</span>
+    </div>
+  </section>
+
+
+  <section class="pagina-a4 page-break">
+    <div class="cabecalho-historia">
+      <div class="meta-tag">Passagem #11 • 1 Samuel 3:10</div>
+      <h2 class="titulo-historia">O Menino Samuel Ouve a Deus</h2>
+      <div class="leitura-pais">
+        <span class="icone-leitura">📖</span>
+        <div class="texto-leitura">
+          <strong>Historinha de 1 Minuto para os Pais:</strong>
+          <p>De noite na caminha, o pequeno Samuel ouviu uma voz o chamando: 'Samuel! Samuel!'. Ele respondeu com o coração aberto: 'Fala, Senhor, o Teu servo está ouvindo'.</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- ÁREA DE DESENHO VETORIAL DE COLORIR -->
+    <div class="moldura-desenho">
+      <div class="ilustracao-colorir">
+        <svg viewBox="0 0 500 500" class="svg-colorir">
+          <!-- Moldura e Cenário de Fundo -->
+          <rect x="10" y="10" width="480" height="480" rx="20" fill="#FFFFFF" stroke="#111111" stroke-width="4"/>
+          <path d="M 10 380 Q 250 350 490 380 L 490 490 L 10 490 Z" fill="#FFFFFF" stroke="#111111" stroke-width="4"/>
+          
+          <!-- Elementos Centrais de Colorir -->
+          <circle cx="250" cy="200" r="110" fill="#FFFFFF" stroke="#111111" stroke-width="5"/>
+          <circle cx="250" cy="200" r="85" fill="#FFFFFF" stroke="#111111" stroke-width="3" stroke-dasharray="8 6"/>
+          
+          <!-- Ícone Simbólico Central de Grande Escala para Colorir -->
+          <text x="250" y="240" font-size="110" text-anchor="middle">🛌🕯️👂</text>
+
+          <!-- Nuvens e Sol de Contorno -->
+          <path d="M 60 90 Q 80 60 110 80 Q 140 60 160 90 Q 180 110 160 130 L 70 130 Q 50 110 60 90 Z" fill="#FFFFFF" stroke="#111111" stroke-width="3"/>
+          <circle cx="420" cy="80" r="30" fill="#FFFFFF" stroke="#111111" stroke-width="3"/>
+          <line x1="420" y1="35" x2="420" y2="45" stroke="#111111" stroke-width="3"/>
+          <line x1="420" y1="115" x2="420" y2="125" stroke="#111111" stroke-width="3"/>
+          <line x1="375" y1="80" x2="385" y2="80" stroke="#111111" stroke-width="3"/>
+          <line x1="455" y1="80" x2="465" y2="80" stroke="#111111" stroke-width="3"/>
+
+          <!-- Linhas de Apoio e Graminha para Colorir -->
+          <path d="M 40 440 L 50 415 L 60 440 M 80 445 L 90 420 L 100 445 M 400 440 L 410 415 L 420 440" fill="none" stroke="#111111" stroke-width="3"/>
+          <text x="250" y="445" font-family="'Plus Jakarta Sans', sans-serif" font-size="16" font-weight="bold" text-anchor="middle" fill="#222">Pinte com suas cores favoritas!</text>
+        </svg>
+      </div>
+    </div>
+
+    <!-- RODAPÉ DA PÁGINA -->
+    <div class="rodape-pagina">
+      <span>Colorindo a Fé • Edição Família</span>
+      <span>Página 11 de 30</span>
+      <span>“Ensina a criança no caminho em que deve andar” (Pv 22:6)</span>
+    </div>
+  </section>
+
+
+  <section class="pagina-a4 page-break">
+    <div class="cabecalho-historia">
+      <div class="meta-tag">Passagem #12 • 1 Samuel 17:34</div>
+      <h2 class="titulo-historia">Davi e o Urso no Pasto</h2>
+      <div class="leitura-pais">
+        <span class="icone-leitura">📖</span>
+        <div class="texto-leitura">
+          <strong>Historinha de 1 Minuto para os Pais:</strong>
+          <p>Davi cuidava das ovelhinhas do seu pai. Quando um animal feroz se aproximava, Davi orava e Deus lhe dava coragem e força para proteger as suas ovelhinhas.</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- ÁREA DE DESENHO VETORIAL DE COLORIR -->
+    <div class="moldura-desenho">
+      <div class="ilustracao-colorir">
+        <svg viewBox="0 0 500 500" class="svg-colorir">
+          <!-- Moldura e Cenário de Fundo -->
+          <rect x="10" y="10" width="480" height="480" rx="20" fill="#FFFFFF" stroke="#111111" stroke-width="4"/>
+          <path d="M 10 380 Q 250 350 490 380 L 490 490 L 10 490 Z" fill="#FFFFFF" stroke="#111111" stroke-width="4"/>
+          
+          <!-- Elementos Centrais de Colorir -->
+          <circle cx="250" cy="200" r="110" fill="#FFFFFF" stroke="#111111" stroke-width="5"/>
+          <circle cx="250" cy="200" r="85" fill="#FFFFFF" stroke="#111111" stroke-width="3" stroke-dasharray="8 6"/>
+          
+          <!-- Ícone Simbólico Central de Grande Escala para Colorir -->
+          <text x="250" y="240" font-size="110" text-anchor="middle">🐑🌿🛡️</text>
+
+          <!-- Nuvens e Sol de Contorno -->
+          <path d="M 60 90 Q 80 60 110 80 Q 140 60 160 90 Q 180 110 160 130 L 70 130 Q 50 110 60 90 Z" fill="#FFFFFF" stroke="#111111" stroke-width="3"/>
+          <circle cx="420" cy="80" r="30" fill="#FFFFFF" stroke="#111111" stroke-width="3"/>
+          <line x1="420" y1="35" x2="420" y2="45" stroke="#111111" stroke-width="3"/>
+          <line x1="420" y1="115" x2="420" y2="125" stroke="#111111" stroke-width="3"/>
+          <line x1="375" y1="80" x2="385" y2="80" stroke="#111111" stroke-width="3"/>
+          <line x1="455" y1="80" x2="465" y2="80" stroke="#111111" stroke-width="3"/>
+
+          <!-- Linhas de Apoio e Graminha para Colorir -->
+          <path d="M 40 440 L 50 415 L 60 440 M 80 445 L 90 420 L 100 445 M 400 440 L 410 415 L 420 440" fill="none" stroke="#111111" stroke-width="3"/>
+          <text x="250" y="445" font-family="'Plus Jakarta Sans', sans-serif" font-size="16" font-weight="bold" text-anchor="middle" fill="#222">Pinte com suas cores favoritas!</text>
+        </svg>
+      </div>
+    </div>
+
+    <!-- RODAPÉ DA PÁGINA -->
+    <div class="rodape-pagina">
+      <span>Colorindo a Fé • Edição Família</span>
+      <span>Página 12 de 30</span>
+      <span>“Ensina a criança no caminho em que deve andar” (Pv 22:6)</span>
+    </div>
+  </section>
+
+
+  <section class="pagina-a4 page-break">
+    <div class="cabecalho-historia">
+      <div class="meta-tag">Passagem #13 • 1 Samuel 17:49</div>
+      <h2 class="titulo-historia">Davi e o Gigante Golias</h2>
+      <div class="leitura-pais">
+        <span class="icone-leitura">📖</span>
+        <div class="texto-leitura">
+          <strong>Historinha de 1 Minuto para os Pais:</strong>
+          <p>Davi não usou armadura pesada nem espada. Ele foi com a sua funda, pedrinhas lisas e muita fé no Senhor. O gigante caiu por terra porque o nosso Deus é maior que tudo!</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- ÁREA DE DESENHO VETORIAL DE COLORIR -->
+    <div class="moldura-desenho">
+      <div class="ilustracao-colorir">
+        <svg viewBox="0 0 500 500" class="svg-colorir">
+          <!-- Moldura e Cenário de Fundo -->
+          <rect x="10" y="10" width="480" height="480" rx="20" fill="#FFFFFF" stroke="#111111" stroke-width="4"/>
+          <path d="M 10 380 Q 250 350 490 380 L 490 490 L 10 490 Z" fill="#FFFFFF" stroke="#111111" stroke-width="4"/>
+          
+          <!-- Elementos Centrais de Colorir -->
+          <circle cx="250" cy="200" r="110" fill="#FFFFFF" stroke="#111111" stroke-width="5"/>
+          <circle cx="250" cy="200" r="85" fill="#FFFFFF" stroke="#111111" stroke-width="3" stroke-dasharray="8 6"/>
+          
+          <!-- Ícone Simbólico Central de Grande Escala para Colorir -->
+          <text x="250" y="240" font-size="110" text-anchor="middle">🎯🪨👑</text>
+
+          <!-- Nuvens e Sol de Contorno -->
+          <path d="M 60 90 Q 80 60 110 80 Q 140 60 160 90 Q 180 110 160 130 L 70 130 Q 50 110 60 90 Z" fill="#FFFFFF" stroke="#111111" stroke-width="3"/>
+          <circle cx="420" cy="80" r="30" fill="#FFFFFF" stroke="#111111" stroke-width="3"/>
+          <line x1="420" y1="35" x2="420" y2="45" stroke="#111111" stroke-width="3"/>
+          <line x1="420" y1="115" x2="420" y2="125" stroke="#111111" stroke-width="3"/>
+          <line x1="375" y1="80" x2="385" y2="80" stroke="#111111" stroke-width="3"/>
+          <line x1="455" y1="80" x2="465" y2="80" stroke="#111111" stroke-width="3"/>
+
+          <!-- Linhas de Apoio e Graminha para Colorir -->
+          <path d="M 40 440 L 50 415 L 60 440 M 80 445 L 90 420 L 100 445 M 400 440 L 410 415 L 420 440" fill="none" stroke="#111111" stroke-width="3"/>
+          <text x="250" y="445" font-family="'Plus Jakarta Sans', sans-serif" font-size="16" font-weight="bold" text-anchor="middle" fill="#222">Pinte com suas cores favoritas!</text>
+        </svg>
+      </div>
+    </div>
+
+    <!-- RODAPÉ DA PÁGINA -->
+    <div class="rodape-pagina">
+      <span>Colorindo a Fé • Edição Família</span>
+      <span>Página 13 de 30</span>
+      <span>“Ensina a criança no caminho em que deve andar” (Pv 22:6)</span>
+    </div>
+  </section>
+
+
+  <section class="pagina-a4 page-break">
+    <div class="cabecalho-historia">
+      <div class="meta-tag">Passagem #14 • 1 Samuel 16:23</div>
+      <h2 class="titulo-historia">Davi Tocando Harpa</h2>
+      <div class="leitura-pais">
+        <span class="icone-leitura">📖</span>
+        <div class="texto-leitura">
+          <strong>Historinha de 1 Minuto para os Pais:</strong>
+          <p>Davi amava compor canções de louvor a Deus com a sua harpa. A música de louvor trazia paz, acalmava o coração do rei Saul e afastava a tristeza.</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- ÁREA DE DESENHO VETORIAL DE COLORIR -->
+    <div class="moldura-desenho">
+      <div class="ilustracao-colorir">
+        <svg viewBox="0 0 500 500" class="svg-colorir">
+          <!-- Moldura e Cenário de Fundo -->
+          <rect x="10" y="10" width="480" height="480" rx="20" fill="#FFFFFF" stroke="#111111" stroke-width="4"/>
+          <path d="M 10 380 Q 250 350 490 380 L 490 490 L 10 490 Z" fill="#FFFFFF" stroke="#111111" stroke-width="4"/>
+          
+          <!-- Elementos Centrais de Colorir -->
+          <circle cx="250" cy="200" r="110" fill="#FFFFFF" stroke="#111111" stroke-width="5"/>
+          <circle cx="250" cy="200" r="85" fill="#FFFFFF" stroke="#111111" stroke-width="3" stroke-dasharray="8 6"/>
+          
+          <!-- Ícone Simbólico Central de Grande Escala para Colorir -->
+          <text x="250" y="240" font-size="110" text-anchor="middle">🎵🪕🕊️</text>
+
+          <!-- Nuvens e Sol de Contorno -->
+          <path d="M 60 90 Q 80 60 110 80 Q 140 60 160 90 Q 180 110 160 130 L 70 130 Q 50 110 60 90 Z" fill="#FFFFFF" stroke="#111111" stroke-width="3"/>
+          <circle cx="420" cy="80" r="30" fill="#FFFFFF" stroke="#111111" stroke-width="3"/>
+          <line x1="420" y1="35" x2="420" y2="45" stroke="#111111" stroke-width="3"/>
+          <line x1="420" y1="115" x2="420" y2="125" stroke="#111111" stroke-width="3"/>
+          <line x1="375" y1="80" x2="385" y2="80" stroke="#111111" stroke-width="3"/>
+          <line x1="455" y1="80" x2="465" y2="80" stroke="#111111" stroke-width="3"/>
+
+          <!-- Linhas de Apoio e Graminha para Colorir -->
+          <path d="M 40 440 L 50 415 L 60 440 M 80 445 L 90 420 L 100 445 M 400 440 L 410 415 L 420 440" fill="none" stroke="#111111" stroke-width="3"/>
+          <text x="250" y="445" font-family="'Plus Jakarta Sans', sans-serif" font-size="16" font-weight="bold" text-anchor="middle" fill="#222">Pinte com suas cores favoritas!</text>
+        </svg>
+      </div>
+    </div>
+
+    <!-- RODAPÉ DA PÁGINA -->
+    <div class="rodape-pagina">
+      <span>Colorindo a Fé • Edição Família</span>
+      <span>Página 14 de 30</span>
+      <span>“Ensina a criança no caminho em que deve andar” (Pv 22:6)</span>
+    </div>
+  </section>
+
+
+  <section class="pagina-a4 page-break">
+    <div class="cabecalho-historia">
+      <div class="meta-tag">Passagem #15 • 1 Reis 17:6</div>
+      <h2 class="titulo-historia">Elias e os Corvos</h2>
+      <div class="leitura-pais">
+        <span class="icone-leitura">📖</span>
+        <div class="texto-leitura">
+          <strong>Historinha de 1 Minuto para os Pais:</strong>
+          <p>No riacho de Querite, o profeta Elias estava com fome. Deus mandou corvos todas as manhãs e tardes trazendo pão quentinho e carne para ele. Deus nunca nos desampara.</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- ÁREA DE DESENHO VETORIAL DE COLORIR -->
+    <div class="moldura-desenho">
+      <div class="ilustracao-colorir">
+        <svg viewBox="0 0 500 500" class="svg-colorir">
+          <!-- Moldura e Cenário de Fundo -->
+          <rect x="10" y="10" width="480" height="480" rx="20" fill="#FFFFFF" stroke="#111111" stroke-width="4"/>
+          <path d="M 10 380 Q 250 350 490 380 L 490 490 L 10 490 Z" fill="#FFFFFF" stroke="#111111" stroke-width="4"/>
+          
+          <!-- Elementos Centrais de Colorir -->
+          <circle cx="250" cy="200" r="110" fill="#FFFFFF" stroke="#111111" stroke-width="5"/>
+          <circle cx="250" cy="200" r="85" fill="#FFFFFF" stroke="#111111" stroke-width="3" stroke-dasharray="8 6"/>
+          
+          <!-- Ícone Simbólico Central de Grande Escala para Colorir -->
+          <text x="250" y="240" font-size="110" text-anchor="middle">🦅🍞💧</text>
+
+          <!-- Nuvens e Sol de Contorno -->
+          <path d="M 60 90 Q 80 60 110 80 Q 140 60 160 90 Q 180 110 160 130 L 70 130 Q 50 110 60 90 Z" fill="#FFFFFF" stroke="#111111" stroke-width="3"/>
+          <circle cx="420" cy="80" r="30" fill="#FFFFFF" stroke="#111111" stroke-width="3"/>
+          <line x1="420" y1="35" x2="420" y2="45" stroke="#111111" stroke-width="3"/>
+          <line x1="420" y1="115" x2="420" y2="125" stroke="#111111" stroke-width="3"/>
+          <line x1="375" y1="80" x2="385" y2="80" stroke="#111111" stroke-width="3"/>
+          <line x1="455" y1="80" x2="465" y2="80" stroke="#111111" stroke-width="3"/>
+
+          <!-- Linhas de Apoio e Graminha para Colorir -->
+          <path d="M 40 440 L 50 415 L 60 440 M 80 445 L 90 420 L 100 445 M 400 440 L 410 415 L 420 440" fill="none" stroke="#111111" stroke-width="3"/>
+          <text x="250" y="445" font-family="'Plus Jakarta Sans', sans-serif" font-size="16" font-weight="bold" text-anchor="middle" fill="#222">Pinte com suas cores favoritas!</text>
+        </svg>
+      </div>
+    </div>
+
+    <!-- RODAPÉ DA PÁGINA -->
+    <div class="rodape-pagina">
+      <span>Colorindo a Fé • Edição Família</span>
+      <span>Página 15 de 30</span>
+      <span>“Ensina a criança no caminho em que deve andar” (Pv 22:6)</span>
+    </div>
+  </section>
+
+
+  <section class="pagina-a4 page-break">
+    <div class="cabecalho-historia">
+      <div class="meta-tag">Passagem #16 • 2 Reis 2:11</div>
+      <h2 class="titulo-historia">Elias e a Carruagem de Fogo</h2>
+      <div class="leitura-pais">
+        <span class="icone-leitura">📖</span>
+        <div class="texto-leitura">
+          <strong>Historinha de 1 Minuto para os Pais:</strong>
+          <p>Um turbilhão de luz e cavalos brilhantes como fogo levaram o profeta Elias para os céus num espetáculo glorioso de amor e poder do Senhor.</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- ÁREA DE DESENHO VETORIAL DE COLORIR -->
+    <div class="moldura-desenho">
+      <div class="ilustracao-colorir">
+        <svg viewBox="0 0 500 500" class="svg-colorir">
+          <!-- Moldura e Cenário de Fundo -->
+          <rect x="10" y="10" width="480" height="480" rx="20" fill="#FFFFFF" stroke="#111111" stroke-width="4"/>
+          <path d="M 10 380 Q 250 350 490 380 L 490 490 L 10 490 Z" fill="#FFFFFF" stroke="#111111" stroke-width="4"/>
+          
+          <!-- Elementos Centrais de Colorir -->
+          <circle cx="250" cy="200" r="110" fill="#FFFFFF" stroke="#111111" stroke-width="5"/>
+          <circle cx="250" cy="200" r="85" fill="#FFFFFF" stroke="#111111" stroke-width="3" stroke-dasharray="8 6"/>
+          
+          <!-- Ícone Simbólico Central de Grande Escala para Colorir -->
+          <text x="250" y="240" font-size="110" text-anchor="middle">🐎🔥☁️</text>
+
+          <!-- Nuvens e Sol de Contorno -->
+          <path d="M 60 90 Q 80 60 110 80 Q 140 60 160 90 Q 180 110 160 130 L 70 130 Q 50 110 60 90 Z" fill="#FFFFFF" stroke="#111111" stroke-width="3"/>
+          <circle cx="420" cy="80" r="30" fill="#FFFFFF" stroke="#111111" stroke-width="3"/>
+          <line x1="420" y1="35" x2="420" y2="45" stroke="#111111" stroke-width="3"/>
+          <line x1="420" y1="115" x2="420" y2="125" stroke="#111111" stroke-width="3"/>
+          <line x1="375" y1="80" x2="385" y2="80" stroke="#111111" stroke-width="3"/>
+          <line x1="455" y1="80" x2="465" y2="80" stroke="#111111" stroke-width="3"/>
+
+          <!-- Linhas de Apoio e Graminha para Colorir -->
+          <path d="M 40 440 L 50 415 L 60 440 M 80 445 L 90 420 L 100 445 M 400 440 L 410 415 L 420 440" fill="none" stroke="#111111" stroke-width="3"/>
+          <text x="250" y="445" font-family="'Plus Jakarta Sans', sans-serif" font-size="16" font-weight="bold" text-anchor="middle" fill="#222">Pinte com suas cores favoritas!</text>
+        </svg>
+      </div>
+    </div>
+
+    <!-- RODAPÉ DA PÁGINA -->
+    <div class="rodape-pagina">
+      <span>Colorindo a Fé • Edição Família</span>
+      <span>Página 16 de 30</span>
+      <span>“Ensina a criança no caminho em que deve andar” (Pv 22:6)</span>
+    </div>
+  </section>
+
+
+  <section class="pagina-a4 page-break">
+    <div class="cabecalho-historia">
+      <div class="meta-tag">Passagem #17 • 2 Reis 5:14</div>
+      <h2 class="titulo-historia">Naamã Curado no Rio</h2>
+      <div class="leitura-pais">
+        <span class="icone-leitura">📖</span>
+        <div class="texto-leitura">
+          <strong>Historinha de 1 Minuto para os Pais:</strong>
+          <p>Uma menina serva contou sobre o Deus de Israel. Naamã mergulhou sete vezes no rio Jordão em obediência e sua pele ficou macia e saudável como a pele de um bebê.</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- ÁREA DE DESENHO VETORIAL DE COLORIR -->
+    <div class="moldura-desenho">
+      <div class="ilustracao-colorir">
+        <svg viewBox="0 0 500 500" class="svg-colorir">
+          <!-- Moldura e Cenário de Fundo -->
+          <rect x="10" y="10" width="480" height="480" rx="20" fill="#FFFFFF" stroke="#111111" stroke-width="4"/>
+          <path d="M 10 380 Q 250 350 490 380 L 490 490 L 10 490 Z" fill="#FFFFFF" stroke="#111111" stroke-width="4"/>
+          
+          <!-- Elementos Centrais de Colorir -->
+          <circle cx="250" cy="200" r="110" fill="#FFFFFF" stroke="#111111" stroke-width="5"/>
+          <circle cx="250" cy="200" r="85" fill="#FFFFFF" stroke="#111111" stroke-width="3" stroke-dasharray="8 6"/>
+          
+          <!-- Ícone Simbólico Central de Grande Escala para Colorir -->
+          <text x="250" y="240" font-size="110" text-anchor="middle">💧🌊✨</text>
+
+          <!-- Nuvens e Sol de Contorno -->
+          <path d="M 60 90 Q 80 60 110 80 Q 140 60 160 90 Q 180 110 160 130 L 70 130 Q 50 110 60 90 Z" fill="#FFFFFF" stroke="#111111" stroke-width="3"/>
+          <circle cx="420" cy="80" r="30" fill="#FFFFFF" stroke="#111111" stroke-width="3"/>
+          <line x1="420" y1="35" x2="420" y2="45" stroke="#111111" stroke-width="3"/>
+          <line x1="420" y1="115" x2="420" y2="125" stroke="#111111" stroke-width="3"/>
+          <line x1="375" y1="80" x2="385" y2="80" stroke="#111111" stroke-width="3"/>
+          <line x1="455" y1="80" x2="465" y2="80" stroke="#111111" stroke-width="3"/>
+
+          <!-- Linhas de Apoio e Graminha para Colorir -->
+          <path d="M 40 440 L 50 415 L 60 440 M 80 445 L 90 420 L 100 445 M 400 440 L 410 415 L 420 440" fill="none" stroke="#111111" stroke-width="3"/>
+          <text x="250" y="445" font-family="'Plus Jakarta Sans', sans-serif" font-size="16" font-weight="bold" text-anchor="middle" fill="#222">Pinte com suas cores favoritas!</text>
+        </svg>
+      </div>
+    </div>
+
+    <!-- RODAPÉ DA PÁGINA -->
+    <div class="rodape-pagina">
+      <span>Colorindo a Fé • Edição Família</span>
+      <span>Página 17 de 30</span>
+      <span>“Ensina a criança no caminho em que deve andar” (Pv 22:6)</span>
+    </div>
+  </section>
+
+
+  <section class="pagina-a4 page-break">
+    <div class="cabecalho-historia">
+      <div class="meta-tag">Passagem #18 • Daniel 6:22</div>
+      <h2 class="titulo-historia">Daniel na Cova dos Leões</h2>
+      <div class="leitura-pais">
+        <span class="icone-leitura">📖</span>
+        <div class="texto-leitura">
+          <strong>Historinha de 1 Minuto para os Pais:</strong>
+          <p>Daniel orava ao Senhor três vezes ao dia na janela do seu quarto. Quando o jogaram na cova dos leões famintos, Deus enviou um anjo que fechou a boca dos leões a noite toda!</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- ÁREA DE DESENHO VETORIAL DE COLORIR -->
+    <div class="moldura-desenho">
+      <div class="ilustracao-colorir">
+        <svg viewBox="0 0 500 500" class="svg-colorir">
+          <!-- Moldura e Cenário de Fundo -->
+          <rect x="10" y="10" width="480" height="480" rx="20" fill="#FFFFFF" stroke="#111111" stroke-width="4"/>
+          <path d="M 10 380 Q 250 350 490 380 L 490 490 L 10 490 Z" fill="#FFFFFF" stroke="#111111" stroke-width="4"/>
+          
+          <!-- Elementos Centrais de Colorir -->
+          <circle cx="250" cy="200" r="110" fill="#FFFFFF" stroke="#111111" stroke-width="5"/>
+          <circle cx="250" cy="200" r="85" fill="#FFFFFF" stroke="#111111" stroke-width="3" stroke-dasharray="8 6"/>
+          
+          <!-- Ícone Simbólico Central de Grande Escala para Colorir -->
+          <text x="250" y="240" font-size="110" text-anchor="middle">🦁😇🔒</text>
+
+          <!-- Nuvens e Sol de Contorno -->
+          <path d="M 60 90 Q 80 60 110 80 Q 140 60 160 90 Q 180 110 160 130 L 70 130 Q 50 110 60 90 Z" fill="#FFFFFF" stroke="#111111" stroke-width="3"/>
+          <circle cx="420" cy="80" r="30" fill="#FFFFFF" stroke="#111111" stroke-width="3"/>
+          <line x1="420" y1="35" x2="420" y2="45" stroke="#111111" stroke-width="3"/>
+          <line x1="420" y1="115" x2="420" y2="125" stroke="#111111" stroke-width="3"/>
+          <line x1="375" y1="80" x2="385" y2="80" stroke="#111111" stroke-width="3"/>
+          <line x1="455" y1="80" x2="465" y2="80" stroke="#111111" stroke-width="3"/>
+
+          <!-- Linhas de Apoio e Graminha para Colorir -->
+          <path d="M 40 440 L 50 415 L 60 440 M 80 445 L 90 420 L 100 445 M 400 440 L 410 415 L 420 440" fill="none" stroke="#111111" stroke-width="3"/>
+          <text x="250" y="445" font-family="'Plus Jakarta Sans', sans-serif" font-size="16" font-weight="bold" text-anchor="middle" fill="#222">Pinte com suas cores favoritas!</text>
+        </svg>
+      </div>
+    </div>
+
+    <!-- RODAPÉ DA PÁGINA -->
+    <div class="rodape-pagina">
+      <span>Colorindo a Fé • Edição Família</span>
+      <span>Página 18 de 30</span>
+      <span>“Ensina a criança no caminho em que deve andar” (Pv 22:6)</span>
+    </div>
+  </section>
+
+
+  <section class="pagina-a4 page-break">
+    <div class="cabecalho-historia">
+      <div class="meta-tag">Passagem #19 • Jonas 1:17</div>
+      <h2 class="titulo-historia">Jonas e o Grande Peixe</h2>
+      <div class="leitura-pais">
+        <span class="icone-leitura">📖</span>
+        <div class="texto-leitura">
+          <strong>Historinha de 1 Minuto para os Pais:</strong>
+          <p>Jonas tentou fugir num barco, mas orou a Deus do fundo do coração. Deus enviou um grande peixe para resgatá-lo e levá-lo em segurança até a praia para cumprir sua missão.</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- ÁREA DE DESENHO VETORIAL DE COLORIR -->
+    <div class="moldura-desenho">
+      <div class="ilustracao-colorir">
+        <svg viewBox="0 0 500 500" class="svg-colorir">
+          <!-- Moldura e Cenário de Fundo -->
+          <rect x="10" y="10" width="480" height="480" rx="20" fill="#FFFFFF" stroke="#111111" stroke-width="4"/>
+          <path d="M 10 380 Q 250 350 490 380 L 490 490 L 10 490 Z" fill="#FFFFFF" stroke="#111111" stroke-width="4"/>
+          
+          <!-- Elementos Centrais de Colorir -->
+          <circle cx="250" cy="200" r="110" fill="#FFFFFF" stroke="#111111" stroke-width="5"/>
+          <circle cx="250" cy="200" r="85" fill="#FFFFFF" stroke="#111111" stroke-width="3" stroke-dasharray="8 6"/>
+          
+          <!-- Ícone Simbólico Central de Grande Escala para Colorir -->
+          <text x="250" y="240" font-size="110" text-anchor="middle">🐋🌊🙏</text>
+
+          <!-- Nuvens e Sol de Contorno -->
+          <path d="M 60 90 Q 80 60 110 80 Q 140 60 160 90 Q 180 110 160 130 L 70 130 Q 50 110 60 90 Z" fill="#FFFFFF" stroke="#111111" stroke-width="3"/>
+          <circle cx="420" cy="80" r="30" fill="#FFFFFF" stroke="#111111" stroke-width="3"/>
+          <line x1="420" y1="35" x2="420" y2="45" stroke="#111111" stroke-width="3"/>
+          <line x1="420" y1="115" x2="420" y2="125" stroke="#111111" stroke-width="3"/>
+          <line x1="375" y1="80" x2="385" y2="80" stroke="#111111" stroke-width="3"/>
+          <line x1="455" y1="80" x2="465" y2="80" stroke="#111111" stroke-width="3"/>
+
+          <!-- Linhas de Apoio e Graminha para Colorir -->
+          <path d="M 40 440 L 50 415 L 60 440 M 80 445 L 90 420 L 100 445 M 400 440 L 410 415 L 420 440" fill="none" stroke="#111111" stroke-width="3"/>
+          <text x="250" y="445" font-family="'Plus Jakarta Sans', sans-serif" font-size="16" font-weight="bold" text-anchor="middle" fill="#222">Pinte com suas cores favoritas!</text>
+        </svg>
+      </div>
+    </div>
+
+    <!-- RODAPÉ DA PÁGINA -->
+    <div class="rodape-pagina">
+      <span>Colorindo a Fé • Edição Família</span>
+      <span>Página 19 de 30</span>
+      <span>“Ensina a criança no caminho em que deve andar” (Pv 22:6)</span>
+    </div>
+  </section>
+
+
+  <section class="pagina-a4 page-break">
+    <div class="cabecalho-historia">
+      <div class="meta-tag">Passagem #20 • Mateus 2:2</div>
+      <h2 class="titulo-historia">A Estrela de Belém</h2>
+      <div class="leitura-pais">
+        <span class="icone-leitura">📖</span>
+        <div class="texto-leitura">
+          <strong>Historinha de 1 Minuto para os Pais:</strong>
+          <p>Uma estrela brilhante e reluzente surgiu no céu guiando os sábios do Oriente até a cidade de Belém para encontrar o Salvador que tinha nascido.</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- ÁREA DE DESENHO VETORIAL DE COLORIR -->
+    <div class="moldura-desenho">
+      <div class="ilustracao-colorir">
+        <svg viewBox="0 0 500 500" class="svg-colorir">
+          <!-- Moldura e Cenário de Fundo -->
+          <rect x="10" y="10" width="480" height="480" rx="20" fill="#FFFFFF" stroke="#111111" stroke-width="4"/>
+          <path d="M 10 380 Q 250 350 490 380 L 490 490 L 10 490 Z" fill="#FFFFFF" stroke="#111111" stroke-width="4"/>
+          
+          <!-- Elementos Centrais de Colorir -->
+          <circle cx="250" cy="200" r="110" fill="#FFFFFF" stroke="#111111" stroke-width="5"/>
+          <circle cx="250" cy="200" r="85" fill="#FFFFFF" stroke="#111111" stroke-width="3" stroke-dasharray="8 6"/>
+          
+          <!-- Ícone Simbólico Central de Grande Escala para Colorir -->
+          <text x="250" y="240" font-size="110" text-anchor="middle">⭐👑🐪</text>
+
+          <!-- Nuvens e Sol de Contorno -->
+          <path d="M 60 90 Q 80 60 110 80 Q 140 60 160 90 Q 180 110 160 130 L 70 130 Q 50 110 60 90 Z" fill="#FFFFFF" stroke="#111111" stroke-width="3"/>
+          <circle cx="420" cy="80" r="30" fill="#FFFFFF" stroke="#111111" stroke-width="3"/>
+          <line x1="420" y1="35" x2="420" y2="45" stroke="#111111" stroke-width="3"/>
+          <line x1="420" y1="115" x2="420" y2="125" stroke="#111111" stroke-width="3"/>
+          <line x1="375" y1="80" x2="385" y2="80" stroke="#111111" stroke-width="3"/>
+          <line x1="455" y1="80" x2="465" y2="80" stroke="#111111" stroke-width="3"/>
+
+          <!-- Linhas de Apoio e Graminha para Colorir -->
+          <path d="M 40 440 L 50 415 L 60 440 M 80 445 L 90 420 L 100 445 M 400 440 L 410 415 L 420 440" fill="none" stroke="#111111" stroke-width="3"/>
+          <text x="250" y="445" font-family="'Plus Jakarta Sans', sans-serif" font-size="16" font-weight="bold" text-anchor="middle" fill="#222">Pinte com suas cores favoritas!</text>
+        </svg>
+      </div>
+    </div>
+
+    <!-- RODAPÉ DA PÁGINA -->
+    <div class="rodape-pagina">
+      <span>Colorindo a Fé • Edição Família</span>
+      <span>Página 20 de 30</span>
+      <span>“Ensina a criança no caminho em que deve andar” (Pv 22:6)</span>
+    </div>
+  </section>
+
+
+  <section class="pagina-a4 page-break">
+    <div class="cabecalho-historia">
+      <div class="meta-tag">Passagem #21 • Lucas 2:7</div>
+      <h2 class="titulo-historia">O Nascimento de Jesus na Manjedoura</h2>
+      <div class="leitura-pais">
+        <span class="icone-leitura">📖</span>
+        <div class="texto-leitura">
+          <strong>Historinha de 1 Minuto para os Pais:</strong>
+          <p>Maria envolveu o bebê Jesus em paninhos e o deitou com carinho numa manjedoura fofa de palha. Os animaizinhos ao redor contemplaram o Filho de Deus que veio nos salvar.</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- ÁREA DE DESENHO VETORIAL DE COLORIR -->
+    <div class="moldura-desenho">
+      <div class="ilustracao-colorir">
+        <svg viewBox="0 0 500 500" class="svg-colorir">
+          <!-- Moldura e Cenário de Fundo -->
+          <rect x="10" y="10" width="480" height="480" rx="20" fill="#FFFFFF" stroke="#111111" stroke-width="4"/>
+          <path d="M 10 380 Q 250 350 490 380 L 490 490 L 10 490 Z" fill="#FFFFFF" stroke="#111111" stroke-width="4"/>
+          
+          <!-- Elementos Centrais de Colorir -->
+          <circle cx="250" cy="200" r="110" fill="#FFFFFF" stroke="#111111" stroke-width="5"/>
+          <circle cx="250" cy="200" r="85" fill="#FFFFFF" stroke="#111111" stroke-width="3" stroke-dasharray="8 6"/>
+          
+          <!-- Ícone Simbólico Central de Grande Escala para Colorir -->
+          <text x="250" y="240" font-size="110" text-anchor="middle">👶🐮🌟</text>
+
+          <!-- Nuvens e Sol de Contorno -->
+          <path d="M 60 90 Q 80 60 110 80 Q 140 60 160 90 Q 180 110 160 130 L 70 130 Q 50 110 60 90 Z" fill="#FFFFFF" stroke="#111111" stroke-width="3"/>
+          <circle cx="420" cy="80" r="30" fill="#FFFFFF" stroke="#111111" stroke-width="3"/>
+          <line x1="420" y1="35" x2="420" y2="45" stroke="#111111" stroke-width="3"/>
+          <line x1="420" y1="115" x2="420" y2="125" stroke="#111111" stroke-width="3"/>
+          <line x1="375" y1="80" x2="385" y2="80" stroke="#111111" stroke-width="3"/>
+          <line x1="455" y1="80" x2="465" y2="80" stroke="#111111" stroke-width="3"/>
+
+          <!-- Linhas de Apoio e Graminha para Colorir -->
+          <path d="M 40 440 L 50 415 L 60 440 M 80 445 L 90 420 L 100 445 M 400 440 L 410 415 L 420 440" fill="none" stroke="#111111" stroke-width="3"/>
+          <text x="250" y="445" font-family="'Plus Jakarta Sans', sans-serif" font-size="16" font-weight="bold" text-anchor="middle" fill="#222">Pinte com suas cores favoritas!</text>
+        </svg>
+      </div>
+    </div>
+
+    <!-- RODAPÉ DA PÁGINA -->
+    <div class="rodape-pagina">
+      <span>Colorindo a Fé • Edição Família</span>
+      <span>Página 21 de 30</span>
+      <span>“Ensina a criança no caminho em que deve andar” (Pv 22:6)</span>
+    </div>
+  </section>
+
+
+  <section class="pagina-a4 page-break">
+    <div class="cabecalho-historia">
+      <div class="meta-tag">Passagem #22 • Lucas 2:14</div>
+      <h2 class="titulo-historia">Os Pastores e o Coral de Anjos</h2>
+      <div class="leitura-pais">
+        <span class="icone-leitura">📖</span>
+        <div class="texto-leitura">
+          <strong>Historinha de 1 Minuto para os Pais:</strong>
+          <p>No meio da noite escura no campo, um coral de anjos luminosos cantou: 'Glória a Deus nas alturas e paz na terra entre as pessoas a quem Ele quer bem!'.</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- ÁREA DE DESENHO VETORIAL DE COLORIR -->
+    <div class="moldura-desenho">
+      <div class="ilustracao-colorir">
+        <svg viewBox="0 0 500 500" class="svg-colorir">
+          <!-- Moldura e Cenário de Fundo -->
+          <rect x="10" y="10" width="480" height="480" rx="20" fill="#FFFFFF" stroke="#111111" stroke-width="4"/>
+          <path d="M 10 380 Q 250 350 490 380 L 490 490 L 10 490 Z" fill="#FFFFFF" stroke="#111111" stroke-width="4"/>
+          
+          <!-- Elementos Centrais de Colorir -->
+          <circle cx="250" cy="200" r="110" fill="#FFFFFF" stroke="#111111" stroke-width="5"/>
+          <circle cx="250" cy="200" r="85" fill="#FFFFFF" stroke="#111111" stroke-width="3" stroke-dasharray="8 6"/>
+          
+          <!-- Ícone Simbólico Central de Grande Escala para Colorir -->
+          <text x="250" y="240" font-size="110" text-anchor="middle">👼🐑✨</text>
+
+          <!-- Nuvens e Sol de Contorno -->
+          <path d="M 60 90 Q 80 60 110 80 Q 140 60 160 90 Q 180 110 160 130 L 70 130 Q 50 110 60 90 Z" fill="#FFFFFF" stroke="#111111" stroke-width="3"/>
+          <circle cx="420" cy="80" r="30" fill="#FFFFFF" stroke="#111111" stroke-width="3"/>
+          <line x1="420" y1="35" x2="420" y2="45" stroke="#111111" stroke-width="3"/>
+          <line x1="420" y1="115" x2="420" y2="125" stroke="#111111" stroke-width="3"/>
+          <line x1="375" y1="80" x2="385" y2="80" stroke="#111111" stroke-width="3"/>
+          <line x1="455" y1="80" x2="465" y2="80" stroke="#111111" stroke-width="3"/>
+
+          <!-- Linhas de Apoio e Graminha para Colorir -->
+          <path d="M 40 440 L 50 415 L 60 440 M 80 445 L 90 420 L 100 445 M 400 440 L 410 415 L 420 440" fill="none" stroke="#111111" stroke-width="3"/>
+          <text x="250" y="445" font-family="'Plus Jakarta Sans', sans-serif" font-size="16" font-weight="bold" text-anchor="middle" fill="#222">Pinte com suas cores favoritas!</text>
+        </svg>
+      </div>
+    </div>
+
+    <!-- RODAPÉ DA PÁGINA -->
+    <div class="rodape-pagina">
+      <span>Colorindo a Fé • Edição Família</span>
+      <span>Página 22 de 30</span>
+      <span>“Ensina a criança no caminho em que deve andar” (Pv 22:6)</span>
+    </div>
+  </section>
+
+
+  <section class="pagina-a4 page-break">
+    <div class="cabecalho-historia">
+      <div class="meta-tag">Passagem #23 • Lucas 2:52</div>
+      <h2 class="titulo-historia">Jesus Crescia em Sabedoria</h2>
+      <div class="leitura-pais">
+        <span class="icone-leitura">📖</span>
+        <div class="texto-leitura">
+          <strong>Historinha de 1 Minuto para os Pais:</strong>
+          <p>Jesus também foi criança como você! Ele ajudava o pai José na marcenaria, obedecia à mãe Maria e crescia forte, inteligente e muito querido por Deus e pelas pessoas.</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- ÁREA DE DESENHO VETORIAL DE COLORIR -->
+    <div class="moldura-desenho">
+      <div class="ilustracao-colorir">
+        <svg viewBox="0 0 500 500" class="svg-colorir">
+          <!-- Moldura e Cenário de Fundo -->
+          <rect x="10" y="10" width="480" height="480" rx="20" fill="#FFFFFF" stroke="#111111" stroke-width="4"/>
+          <path d="M 10 380 Q 250 350 490 380 L 490 490 L 10 490 Z" fill="#FFFFFF" stroke="#111111" stroke-width="4"/>
+          
+          <!-- Elementos Centrais de Colorir -->
+          <circle cx="250" cy="200" r="110" fill="#FFFFFF" stroke="#111111" stroke-width="5"/>
+          <circle cx="250" cy="200" r="85" fill="#FFFFFF" stroke="#111111" stroke-width="3" stroke-dasharray="8 6"/>
+          
+          <!-- Ícone Simbólico Central de Grande Escala para Colorir -->
+          <text x="250" y="240" font-size="110" text-anchor="middle">🪵🔨📖</text>
+
+          <!-- Nuvens e Sol de Contorno -->
+          <path d="M 60 90 Q 80 60 110 80 Q 140 60 160 90 Q 180 110 160 130 L 70 130 Q 50 110 60 90 Z" fill="#FFFFFF" stroke="#111111" stroke-width="3"/>
+          <circle cx="420" cy="80" r="30" fill="#FFFFFF" stroke="#111111" stroke-width="3"/>
+          <line x1="420" y1="35" x2="420" y2="45" stroke="#111111" stroke-width="3"/>
+          <line x1="420" y1="115" x2="420" y2="125" stroke="#111111" stroke-width="3"/>
+          <line x1="375" y1="80" x2="385" y2="80" stroke="#111111" stroke-width="3"/>
+          <line x1="455" y1="80" x2="465" y2="80" stroke="#111111" stroke-width="3"/>
+
+          <!-- Linhas de Apoio e Graminha para Colorir -->
+          <path d="M 40 440 L 50 415 L 60 440 M 80 445 L 90 420 L 100 445 M 400 440 L 410 415 L 420 440" fill="none" stroke="#111111" stroke-width="3"/>
+          <text x="250" y="445" font-family="'Plus Jakarta Sans', sans-serif" font-size="16" font-weight="bold" text-anchor="middle" fill="#222">Pinte com suas cores favoritas!</text>
+        </svg>
+      </div>
+    </div>
+
+    <!-- RODAPÉ DA PÁGINA -->
+    <div class="rodape-pagina">
+      <span>Colorindo a Fé • Edição Família</span>
+      <span>Página 23 de 30</span>
+      <span>“Ensina a criança no caminho em que deve andar” (Pv 22:6)</span>
+    </div>
+  </section>
+
+
+  <section class="pagina-a4 page-break">
+    <div class="cabecalho-historia">
+      <div class="meta-tag">Passagem #24 • Mateus 3:16</div>
+      <h2 class="titulo-historia">O Batismo de Jesus</h2>
+      <div class="leitura-pais">
+        <span class="icone-leitura">📖</span>
+        <div class="texto-leitura">
+          <strong>Historinha de 1 Minuto para os Pais:</strong>
+          <p>Quando Jesus foi batizado nas águas por João Batista, o céu se abriu e o Espírito Santo desceu suave como uma pombinha branca, e uma voz disse: 'Este é meu Filho amado'.</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- ÁREA DE DESENHO VETORIAL DE COLORIR -->
+    <div class="moldura-desenho">
+      <div class="ilustracao-colorir">
+        <svg viewBox="0 0 500 500" class="svg-colorir">
+          <!-- Moldura e Cenário de Fundo -->
+          <rect x="10" y="10" width="480" height="480" rx="20" fill="#FFFFFF" stroke="#111111" stroke-width="4"/>
+          <path d="M 10 380 Q 250 350 490 380 L 490 490 L 10 490 Z" fill="#FFFFFF" stroke="#111111" stroke-width="4"/>
+          
+          <!-- Elementos Centrais de Colorir -->
+          <circle cx="250" cy="200" r="110" fill="#FFFFFF" stroke="#111111" stroke-width="5"/>
+          <circle cx="250" cy="200" r="85" fill="#FFFFFF" stroke="#111111" stroke-width="3" stroke-dasharray="8 6"/>
+          
+          <!-- Ícone Simbólico Central de Grande Escala para Colorir -->
+          <text x="250" y="240" font-size="110" text-anchor="middle">🕊️💧☀️</text>
+
+          <!-- Nuvens e Sol de Contorno -->
+          <path d="M 60 90 Q 80 60 110 80 Q 140 60 160 90 Q 180 110 160 130 L 70 130 Q 50 110 60 90 Z" fill="#FFFFFF" stroke="#111111" stroke-width="3"/>
+          <circle cx="420" cy="80" r="30" fill="#FFFFFF" stroke="#111111" stroke-width="3"/>
+          <line x1="420" y1="35" x2="420" y2="45" stroke="#111111" stroke-width="3"/>
+          <line x1="420" y1="115" x2="420" y2="125" stroke="#111111" stroke-width="3"/>
+          <line x1="375" y1="80" x2="385" y2="80" stroke="#111111" stroke-width="3"/>
+          <line x1="455" y1="80" x2="465" y2="80" stroke="#111111" stroke-width="3"/>
+
+          <!-- Linhas de Apoio e Graminha para Colorir -->
+          <path d="M 40 440 L 50 415 L 60 440 M 80 445 L 90 420 L 100 445 M 400 440 L 410 415 L 420 440" fill="none" stroke="#111111" stroke-width="3"/>
+          <text x="250" y="445" font-family="'Plus Jakarta Sans', sans-serif" font-size="16" font-weight="bold" text-anchor="middle" fill="#222">Pinte com suas cores favoritas!</text>
+        </svg>
+      </div>
+    </div>
+
+    <!-- RODAPÉ DA PÁGINA -->
+    <div class="rodape-pagina">
+      <span>Colorindo a Fé • Edição Família</span>
+      <span>Página 24 de 30</span>
+      <span>“Ensina a criança no caminho em que deve andar” (Pv 22:6)</span>
+    </div>
+  </section>
+
+
+  <section class="pagina-a4 page-break">
+    <div class="cabecalho-historia">
+      <div class="meta-tag">Passagem #25 • Lucas 5:6</div>
+      <h2 class="titulo-historia">Jesus e a Pesca Maravilhosa</h2>
+      <div class="leitura-pais">
+        <span class="icone-leitura">📖</span>
+        <div class="texto-leitura">
+          <strong>Historinha de 1 Minuto para os Pais:</strong>
+          <p>Pedro passou a noite inteira tentando pescar e não pegou nada. Jesus disse: 'Lance a rede do outro lado'. As redes vieram tão cheias de peixes grandes que quase arrebentaram!</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- ÁREA DE DESENHO VETORIAL DE COLORIR -->
+    <div class="moldura-desenho">
+      <div class="ilustracao-colorir">
+        <svg viewBox="0 0 500 500" class="svg-colorir">
+          <!-- Moldura e Cenário de Fundo -->
+          <rect x="10" y="10" width="480" height="480" rx="20" fill="#FFFFFF" stroke="#111111" stroke-width="4"/>
+          <path d="M 10 380 Q 250 350 490 380 L 490 490 L 10 490 Z" fill="#FFFFFF" stroke="#111111" stroke-width="4"/>
+          
+          <!-- Elementos Centrais de Colorir -->
+          <circle cx="250" cy="200" r="110" fill="#FFFFFF" stroke="#111111" stroke-width="5"/>
+          <circle cx="250" cy="200" r="85" fill="#FFFFFF" stroke="#111111" stroke-width="3" stroke-dasharray="8 6"/>
+          
+          <!-- Ícone Simbólico Central de Grande Escala para Colorir -->
+          <text x="250" y="240" font-size="110" text-anchor="middle">🎣🐟⛵</text>
+
+          <!-- Nuvens e Sol de Contorno -->
+          <path d="M 60 90 Q 80 60 110 80 Q 140 60 160 90 Q 180 110 160 130 L 70 130 Q 50 110 60 90 Z" fill="#FFFFFF" stroke="#111111" stroke-width="3"/>
+          <circle cx="420" cy="80" r="30" fill="#FFFFFF" stroke="#111111" stroke-width="3"/>
+          <line x1="420" y1="35" x2="420" y2="45" stroke="#111111" stroke-width="3"/>
+          <line x1="420" y1="115" x2="420" y2="125" stroke="#111111" stroke-width="3"/>
+          <line x1="375" y1="80" x2="385" y2="80" stroke="#111111" stroke-width="3"/>
+          <line x1="455" y1="80" x2="465" y2="80" stroke="#111111" stroke-width="3"/>
+
+          <!-- Linhas de Apoio e Graminha para Colorir -->
+          <path d="M 40 440 L 50 415 L 60 440 M 80 445 L 90 420 L 100 445 M 400 440 L 410 415 L 420 440" fill="none" stroke="#111111" stroke-width="3"/>
+          <text x="250" y="445" font-family="'Plus Jakarta Sans', sans-serif" font-size="16" font-weight="bold" text-anchor="middle" fill="#222">Pinte com suas cores favoritas!</text>
+        </svg>
+      </div>
+    </div>
+
+    <!-- RODAPÉ DA PÁGINA -->
+    <div class="rodape-pagina">
+      <span>Colorindo a Fé • Edição Família</span>
+      <span>Página 25 de 30</span>
+      <span>“Ensina a criança no caminho em que deve andar” (Pv 22:6)</span>
+    </div>
+  </section>
+
+
+  <section class="pagina-a4 page-break">
+    <div class="cabecalho-historia">
+      <div class="meta-tag">Passagem #26 • Marcos 4:39</div>
+      <h2 class="titulo-historia">Jesus Acalma a Tempestade</h2>
+      <div class="leitura-pais">
+        <span class="icone-leitura">📖</span>
+        <div class="texto-leitura">
+          <strong>Historinha de 1 Minuto para os Pais:</strong>
+          <p>O vento soprava forte e as ondas batiam no barco. Os discípulos ficaram com medo, mas Jesus se levantou e disse ao vento: 'Silêncio! Acalme-se!'. E veio uma grande bonança.</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- ÁREA DE DESENHO VETORIAL DE COLORIR -->
+    <div class="moldura-desenho">
+      <div class="ilustracao-colorir">
+        <svg viewBox="0 0 500 500" class="svg-colorir">
+          <!-- Moldura e Cenário de Fundo -->
+          <rect x="10" y="10" width="480" height="480" rx="20" fill="#FFFFFF" stroke="#111111" stroke-width="4"/>
+          <path d="M 10 380 Q 250 350 490 380 L 490 490 L 10 490 Z" fill="#FFFFFF" stroke="#111111" stroke-width="4"/>
+          
+          <!-- Elementos Centrais de Colorir -->
+          <circle cx="250" cy="200" r="110" fill="#FFFFFF" stroke="#111111" stroke-width="5"/>
+          <circle cx="250" cy="200" r="85" fill="#FFFFFF" stroke="#111111" stroke-width="3" stroke-dasharray="8 6"/>
+          
+          <!-- Ícone Simbólico Central de Grande Escala para Colorir -->
+          <text x="250" y="240" font-size="110" text-anchor="middle">⛵🌊🌈</text>
+
+          <!-- Nuvens e Sol de Contorno -->
+          <path d="M 60 90 Q 80 60 110 80 Q 140 60 160 90 Q 180 110 160 130 L 70 130 Q 50 110 60 90 Z" fill="#FFFFFF" stroke="#111111" stroke-width="3"/>
+          <circle cx="420" cy="80" r="30" fill="#FFFFFF" stroke="#111111" stroke-width="3"/>
+          <line x1="420" y1="35" x2="420" y2="45" stroke="#111111" stroke-width="3"/>
+          <line x1="420" y1="115" x2="420" y2="125" stroke="#111111" stroke-width="3"/>
+          <line x1="375" y1="80" x2="385" y2="80" stroke="#111111" stroke-width="3"/>
+          <line x1="455" y1="80" x2="465" y2="80" stroke="#111111" stroke-width="3"/>
+
+          <!-- Linhas de Apoio e Graminha para Colorir -->
+          <path d="M 40 440 L 50 415 L 60 440 M 80 445 L 90 420 L 100 445 M 400 440 L 410 415 L 420 440" fill="none" stroke="#111111" stroke-width="3"/>
+          <text x="250" y="445" font-family="'Plus Jakarta Sans', sans-serif" font-size="16" font-weight="bold" text-anchor="middle" fill="#222">Pinte com suas cores favoritas!</text>
+        </svg>
+      </div>
+    </div>
+
+    <!-- RODAPÉ DA PÁGINA -->
+    <div class="rodape-pagina">
+      <span>Colorindo a Fé • Edição Família</span>
+      <span>Página 26 de 30</span>
+      <span>“Ensina a criança no caminho em que deve andar” (Pv 22:6)</span>
+    </div>
+  </section>
+
+
+  <section class="pagina-a4 page-break">
+    <div class="cabecalho-historia">
+      <div class="meta-tag">Passagem #27 • João 6:9</div>
+      <h2 class="titulo-historia">A Multiplicação dos Pães e Peixinhos</h2>
+      <div class="leitura-pais">
+        <span class="icone-leitura">📖</span>
+        <div class="texto-leitura">
+          <strong>Historinha de 1 Minuto para os Pais:</strong>
+          <p>Um menininho generoso ofereceu o seu lanchinho: cinco pãezinhos de cevada e dois peixinhos. Jesus agradeceu ao Pai e alimentou mais de cinco mil pessoas!</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- ÁREA DE DESENHO VETORIAL DE COLORIR -->
+    <div class="moldura-desenho">
+      <div class="ilustracao-colorir">
+        <svg viewBox="0 0 500 500" class="svg-colorir">
+          <!-- Moldura e Cenário de Fundo -->
+          <rect x="10" y="10" width="480" height="480" rx="20" fill="#FFFFFF" stroke="#111111" stroke-width="4"/>
+          <path d="M 10 380 Q 250 350 490 380 L 490 490 L 10 490 Z" fill="#FFFFFF" stroke="#111111" stroke-width="4"/>
+          
+          <!-- Elementos Centrais de Colorir -->
+          <circle cx="250" cy="200" r="110" fill="#FFFFFF" stroke="#111111" stroke-width="5"/>
+          <circle cx="250" cy="200" r="85" fill="#FFFFFF" stroke="#111111" stroke-width="3" stroke-dasharray="8 6"/>
+          
+          <!-- Ícone Simbólico Central de Grande Escala para Colorir -->
+          <text x="250" y="240" font-size="110" text-anchor="middle">🍞🐟🧺</text>
+
+          <!-- Nuvens e Sol de Contorno -->
+          <path d="M 60 90 Q 80 60 110 80 Q 140 60 160 90 Q 180 110 160 130 L 70 130 Q 50 110 60 90 Z" fill="#FFFFFF" stroke="#111111" stroke-width="3"/>
+          <circle cx="420" cy="80" r="30" fill="#FFFFFF" stroke="#111111" stroke-width="3"/>
+          <line x1="420" y1="35" x2="420" y2="45" stroke="#111111" stroke-width="3"/>
+          <line x1="420" y1="115" x2="420" y2="125" stroke="#111111" stroke-width="3"/>
+          <line x1="375" y1="80" x2="385" y2="80" stroke="#111111" stroke-width="3"/>
+          <line x1="455" y1="80" x2="465" y2="80" stroke="#111111" stroke-width="3"/>
+
+          <!-- Linhas de Apoio e Graminha para Colorir -->
+          <path d="M 40 440 L 50 415 L 60 440 M 80 445 L 90 420 L 100 445 M 400 440 L 410 415 L 420 440" fill="none" stroke="#111111" stroke-width="3"/>
+          <text x="250" y="445" font-family="'Plus Jakarta Sans', sans-serif" font-size="16" font-weight="bold" text-anchor="middle" fill="#222">Pinte com suas cores favoritas!</text>
+        </svg>
+      </div>
+    </div>
+
+    <!-- RODAPÉ DA PÁGINA -->
+    <div class="rodape-pagina">
+      <span>Colorindo a Fé • Edição Família</span>
+      <span>Página 27 de 30</span>
+      <span>“Ensina a criança no caminho em que deve andar” (Pv 22:6)</span>
+    </div>
+  </section>
+
+
+  <section class="pagina-a4 page-break">
+    <div class="cabecalho-historia">
+      <div class="meta-tag">Passagem #28 • Lucas 15:5</div>
+      <h2 class="titulo-historia">A Ovelhinha Perdida nos Ombros</h2>
+      <div class="leitura-pais">
+        <span class="icone-leitura">📖</span>
+        <div class="texto-leitura">
+          <strong>Historinha de 1 Minuto para os Pais:</strong>
+          <p>O Bom Pastor tinha cem ovelhas. Quando uma se perdeu nas pedras, ele foi atrás até encontrá-la, a colocou com alegria sobre os ombros e a trouxe de volta para casa.</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- ÁREA DE DESENHO VETORIAL DE COLORIR -->
+    <div class="moldura-desenho">
+      <div class="ilustracao-colorir">
+        <svg viewBox="0 0 500 500" class="svg-colorir">
+          <!-- Moldura e Cenário de Fundo -->
+          <rect x="10" y="10" width="480" height="480" rx="20" fill="#FFFFFF" stroke="#111111" stroke-width="4"/>
+          <path d="M 10 380 Q 250 350 490 380 L 490 490 L 10 490 Z" fill="#FFFFFF" stroke="#111111" stroke-width="4"/>
+          
+          <!-- Elementos Centrais de Colorir -->
+          <circle cx="250" cy="200" r="110" fill="#FFFFFF" stroke="#111111" stroke-width="5"/>
+          <circle cx="250" cy="200" r="85" fill="#FFFFFF" stroke="#111111" stroke-width="3" stroke-dasharray="8 6"/>
+          
+          <!-- Ícone Simbólico Central de Grande Escala para Colorir -->
+          <text x="250" y="240" font-size="110" text-anchor="middle">🐑🚶‍♂️❤️</text>
+
+          <!-- Nuvens e Sol de Contorno -->
+          <path d="M 60 90 Q 80 60 110 80 Q 140 60 160 90 Q 180 110 160 130 L 70 130 Q 50 110 60 90 Z" fill="#FFFFFF" stroke="#111111" stroke-width="3"/>
+          <circle cx="420" cy="80" r="30" fill="#FFFFFF" stroke="#111111" stroke-width="3"/>
+          <line x1="420" y1="35" x2="420" y2="45" stroke="#111111" stroke-width="3"/>
+          <line x1="420" y1="115" x2="420" y2="125" stroke="#111111" stroke-width="3"/>
+          <line x1="375" y1="80" x2="385" y2="80" stroke="#111111" stroke-width="3"/>
+          <line x1="455" y1="80" x2="465" y2="80" stroke="#111111" stroke-width="3"/>
+
+          <!-- Linhas de Apoio e Graminha para Colorir -->
+          <path d="M 40 440 L 50 415 L 60 440 M 80 445 L 90 420 L 100 445 M 400 440 L 410 415 L 420 440" fill="none" stroke="#111111" stroke-width="3"/>
+          <text x="250" y="445" font-family="'Plus Jakarta Sans', sans-serif" font-size="16" font-weight="bold" text-anchor="middle" fill="#222">Pinte com suas cores favoritas!</text>
+        </svg>
+      </div>
+    </div>
+
+    <!-- RODAPÉ DA PÁGINA -->
+    <div class="rodape-pagina">
+      <span>Colorindo a Fé • Edição Família</span>
+      <span>Página 28 de 30</span>
+      <span>“Ensina a criança no caminho em que deve andar” (Pv 22:6)</span>
+    </div>
+  </section>
+
+
+  <section class="pagina-a4 page-break">
+    <div class="cabecalho-historia">
+      <div class="meta-tag">Passagem #29 • Marcos 10:14</div>
+      <h2 class="titulo-historia">Jesus e as Crianças</h2>
+      <div class="leitura-pais">
+        <span class="icone-leitura">📖</span>
+        <div class="texto-leitura">
+          <strong>Historinha de 1 Minuto para os Pais:</strong>
+          <p>Os discípulos achavam que Jesus estava ocupado demais, mas Ele disse: 'Deixem vir a mim as crianças, pois das tais é o Reino dos Céus'. E Ele abraçou e abençoou cada uma.</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- ÁREA DE DESENHO VETORIAL DE COLORIR -->
+    <div class="moldura-desenho">
+      <div class="ilustracao-colorir">
+        <svg viewBox="0 0 500 500" class="svg-colorir">
+          <!-- Moldura e Cenário de Fundo -->
+          <rect x="10" y="10" width="480" height="480" rx="20" fill="#FFFFFF" stroke="#111111" stroke-width="4"/>
+          <path d="M 10 380 Q 250 350 490 380 L 490 490 L 10 490 Z" fill="#FFFFFF" stroke="#111111" stroke-width="4"/>
+          
+          <!-- Elementos Centrais de Colorir -->
+          <circle cx="250" cy="200" r="110" fill="#FFFFFF" stroke="#111111" stroke-width="5"/>
+          <circle cx="250" cy="200" r="85" fill="#FFFFFF" stroke="#111111" stroke-width="3" stroke-dasharray="8 6"/>
+          
+          <!-- Ícone Simbólico Central de Grande Escala para Colorir -->
+          <text x="250" y="240" font-size="110" text-anchor="middle">👶👧🙏</text>
+
+          <!-- Nuvens e Sol de Contorno -->
+          <path d="M 60 90 Q 80 60 110 80 Q 140 60 160 90 Q 180 110 160 130 L 70 130 Q 50 110 60 90 Z" fill="#FFFFFF" stroke="#111111" stroke-width="3"/>
+          <circle cx="420" cy="80" r="30" fill="#FFFFFF" stroke="#111111" stroke-width="3"/>
+          <line x1="420" y1="35" x2="420" y2="45" stroke="#111111" stroke-width="3"/>
+          <line x1="420" y1="115" x2="420" y2="125" stroke="#111111" stroke-width="3"/>
+          <line x1="375" y1="80" x2="385" y2="80" stroke="#111111" stroke-width="3"/>
+          <line x1="455" y1="80" x2="465" y2="80" stroke="#111111" stroke-width="3"/>
+
+          <!-- Linhas de Apoio e Graminha para Colorir -->
+          <path d="M 40 440 L 50 415 L 60 440 M 80 445 L 90 420 L 100 445 M 400 440 L 410 415 L 420 440" fill="none" stroke="#111111" stroke-width="3"/>
+          <text x="250" y="445" font-family="'Plus Jakarta Sans', sans-serif" font-size="16" font-weight="bold" text-anchor="middle" fill="#222">Pinte com suas cores favoritas!</text>
+        </svg>
+      </div>
+    </div>
+
+    <!-- RODAPÉ DA PÁGINA -->
+    <div class="rodape-pagina">
+      <span>Colorindo a Fé • Edição Família</span>
+      <span>Página 29 de 30</span>
+      <span>“Ensina a criança no caminho em que deve andar” (Pv 22:6)</span>
+    </div>
+  </section>
+
+
+  <section class="pagina-a4 page-break">
+    <div class="cabecalho-historia">
+      <div class="meta-tag">Passagem #30 • Mateus 28:6</div>
+      <h2 class="titulo-historia">A Ressurreição e a Esperança</h2>
+      <div class="leitura-pais">
+        <span class="icone-leitura">📖</span>
+        <div class="texto-leitura">
+          <strong>Historinha de 1 Minuto para os Pais:</strong>
+          <p>Na manhã de domingo, a pedra do túmulo estava rolada e o anjo anunciou com alegria: 'Ele não está aqui, Ele ressuscitou!'. Jesus está vivo e cuida de você todos os dias!</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- ÁREA DE DESENHO VETORIAL DE COLORIR -->
+    <div class="moldura-desenho">
+      <div class="ilustracao-colorir">
+        <svg viewBox="0 0 500 500" class="svg-colorir">
+          <!-- Moldura e Cenário de Fundo -->
+          <rect x="10" y="10" width="480" height="480" rx="20" fill="#FFFFFF" stroke="#111111" stroke-width="4"/>
+          <path d="M 10 380 Q 250 350 490 380 L 490 490 L 10 490 Z" fill="#FFFFFF" stroke="#111111" stroke-width="4"/>
+          
+          <!-- Elementos Centrais de Colorir -->
+          <circle cx="250" cy="200" r="110" fill="#FFFFFF" stroke="#111111" stroke-width="5"/>
+          <circle cx="250" cy="200" r="85" fill="#FFFFFF" stroke="#111111" stroke-width="3" stroke-dasharray="8 6"/>
+          
+          <!-- Ícone Simbólico Central de Grande Escala para Colorir -->
+          <text x="250" y="240" font-size="110" text-anchor="middle">☀️🕊️🌸</text>
+
+          <!-- Nuvens e Sol de Contorno -->
+          <path d="M 60 90 Q 80 60 110 80 Q 140 60 160 90 Q 180 110 160 130 L 70 130 Q 50 110 60 90 Z" fill="#FFFFFF" stroke="#111111" stroke-width="3"/>
+          <circle cx="420" cy="80" r="30" fill="#FFFFFF" stroke="#111111" stroke-width="3"/>
+          <line x1="420" y1="35" x2="420" y2="45" stroke="#111111" stroke-width="3"/>
+          <line x1="420" y1="115" x2="420" y2="125" stroke="#111111" stroke-width="3"/>
+          <line x1="375" y1="80" x2="385" y2="80" stroke="#111111" stroke-width="3"/>
+          <line x1="455" y1="80" x2="465" y2="80" stroke="#111111" stroke-width="3"/>
+
+          <!-- Linhas de Apoio e Graminha para Colorir -->
+          <path d="M 40 440 L 50 415 L 60 440 M 80 445 L 90 420 L 100 445 M 400 440 L 410 415 L 420 440" fill="none" stroke="#111111" stroke-width="3"/>
+          <text x="250" y="445" font-family="'Plus Jakarta Sans', sans-serif" font-size="16" font-weight="bold" text-anchor="middle" fill="#222">Pinte com suas cores favoritas!</text>
+        </svg>
+      </div>
+    </div>
+
+    <!-- RODAPÉ DA PÁGINA -->
+    <div class="rodape-pagina">
+      <span>Colorindo a Fé • Edição Família</span>
+      <span>Página 30 de 30</span>
+      <span>“Ensina a criança no caminho em que deve andar” (Pv 22:6)</span>
+    </div>
+  </section>
+
   </div>
 </body>
 </html>
