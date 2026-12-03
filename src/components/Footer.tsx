@@ -123,6 +123,13 @@ export function Footer({ locale = 'pt' }: { locale?: Locale }) {
               English (/en/)
             </a>
             <span className="text-slate-400">•</span>
+            <a href="/politica-de-privacidade/" className="hover:text-emerald-400 transition-colors">
+              Privacidade
+            </a>
+            <a href="/termos-de-uso/" className="hover:text-emerald-400 transition-colors">
+              Termos de Uso
+            </a>
+            <span className="text-slate-400">•</span>
             <a href="/llms.txt" className="hover:text-emerald-400 transition-colors">
               llms.txt
             </a>
