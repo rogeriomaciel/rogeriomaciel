@@ -105,7 +105,7 @@ export function HomeFiveSims({ locale = 'pt' }: { locale?: Locale }) {
           <div className="flex flex-col md:flex-row md:items-center justify-between gap-6 mb-8">
             <div>
               <p className="text-xs font-mono uppercase tracking-widest text-emerald-400">
-                {isEn ? '02 / Why Trust This Work' : '02 / Quem Está Por Trás'}
+                {isEn ? 'Why Trust This Work' : 'Quem Está Por Trás'}
               </p>
               <h2 className="text-2xl sm:text-3xl font-bold text-white mt-1">
                 {isEn
@@ -242,7 +242,7 @@ export function HomeFiveSims({ locale = 'pt' }: { locale?: Locale }) {
         <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="max-w-2xl mb-10 space-y-2">
             <p className="text-xs font-mono uppercase tracking-widest text-emerald-400">
-              {isEn ? '03 / Choose Your Bottleneck' : '03 / Escolha o Seu Gargalo'}
+              {isEn ? 'Choose Your Bottleneck' : 'Escolha o Seu Gargalo'}
             </p>
             <h2 className="text-2xl sm:text-4xl font-bold text-white tracking-tight">
               {isEn ? 'Where do you want to dive deeper?' : 'Qual parte você quer ver em detalhes?'}
@@ -284,7 +284,7 @@ export function HomeFiveSims({ locale = 'pt' }: { locale?: Locale }) {
         <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 space-y-10">
           <div>
             <p className="text-xs font-mono uppercase tracking-widest text-emerald-400">
-              {isEn ? '04 / Cost of Inaction vs. Real Impact' : '04 / O Custo de Não Resolver vs. Impacto Real'}
+              {isEn ? 'Cost of Inaction vs. Real Impact' : 'O Custo de Não Resolver vs. Impacto Real'}
             </p>
             <h2 className="text-2xl sm:text-3xl font-bold text-white mt-1">
               {isEn ? 'What changes in practice (for business and engineering)' : 'O que muda na prática para o caixa e para a tecnologia'}
@@ -400,7 +400,7 @@ export function HomeFiveSims({ locale = 'pt' }: { locale?: Locale }) {
       <section className="py-16 lg:py-20 bg-[#07090E]">
         <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center space-y-6">
           <p className="text-xs font-mono uppercase tracking-widest text-emerald-400">
-            {isEn ? '05 / Next Step' : '05 / Próximo Passo'}
+            {isEn ? 'Next Step' : 'Próximo Passo'}
           </p>
           <h2 className="text-2xl sm:text-4xl font-bold text-white tracking-tight">
             {isEn
