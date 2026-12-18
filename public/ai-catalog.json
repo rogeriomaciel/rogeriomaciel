@@ -1,24 +1,27 @@
 {
   "specVersion": "1.0",
   "host": {
-    "displayName": "Rogério Maciel",
+    "displayName": "Rogério Maciel — Software & AI Automation Architect",
     "identifier": "did:web:rogeriomaciel.com.br",
     "documentationUrl": "https://rogeriomaciel.com.br/llms.txt"
   },
   "entries": [
     {
-      "identifier": "urn:air:rogeriomaciel:expert-profile",
-      "displayName": "Rogério Maciel — Engenharia Core-Bare-Metal",
-      "type": "agent",
-      "description": "Recriação de sites para alta conversão e abertura instantânea (< 0.8s) com a arquitetura Core-Bare-Metal.",
+      "identifier": "urn:air:rogeriomaciel:architecture-platform",
+      "displayName": "Rogério Maciel — Engenharia de Software, IA no WhatsApp & Automação em Produção",
+      "type": "architect",
+      "description": "Arquitetura de software distribuída, IA determinística no WhatsApp sem alucinações, transpilação de fluxos n8n para microsserviços Fastify/Bun e fechamento de loop entre busca, anúncios e vendas.",
       "data": {
-        "description": "Engenharia de software especializada em Core Web Vitals, eliminação de tempo de carregamento e redução do custo por lead.",
-        "documentation": "https://rogeriomaciel.com.br/llms-full.txt"
+        "description": "20+ anos de experiência em computação, ex-Head Neoway Big Data, ex-CTO Traffega, Ciência da Computação UFPB e pesquisador CNPq.",
+        "documentation": "https://rogeriomaciel.com.br/llms-full.txt",
+        "github": "https://github.com/rogeriomaciel",
+        "whatsapp": "https://wa.me/5562996232227"
       },
       "representativeQueries": [
-        "Quem é Rogério Maciel?",
-        "O que é a Arquitetura Core-Bare-Metal?",
-        "Como recriar meu site para abrir em menos de 1 segundo?"
+        "Quem é Rogério Maciel arquiteto de software?",
+        "Como colocar IA no WhatsApp sem inventar preços?",
+        "Como converter fluxos do n8n em microsserviços rápidos em Fastify ou Bun?",
+        "Case Oficina Kadosh R$ 884,66 em anúncios para R$ 35.164,32 em 30 dias"
       ]
     }
   ]

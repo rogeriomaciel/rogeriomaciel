@@ -17,6 +17,12 @@
 - **Perfil Upwork Oficial:** Automation Platform Architect | n8n, AI Agents & Fintech | Full-Stack ($35.00/hr)
 - **Localização:** Aparecida de Goiânia, GO – Brasil (Atuação Global Remota).
 
+## Páginas Principais do Site
+- [Home em Português](/pt/): Posicionamento, case real da Oficina Kadosh e contato direto no WhatsApp.
+- [Home em Inglês](/en/): International engineering overview, live case study, and WhatsApp contact.
+- [Cases em Produção](/pt/cases/): Sistemas rodando ao vivo (CoreAuto OS, AdsWhats Monitor, InRoom, Kadosh).
+- [Catálogo Técnico (90+ Guias)](/solucoes/): Guias práticos de IA no WhatsApp, Fastify/Bun e automação empresarial.
+
 ---
 
 ## Principais Pilares Técnicos & Inovações de Engenharia
@@ -57,8 +63,18 @@
 
 ---
 
+## Case Real Comprovado: Oficina Kadosh (30 Dias)
+- **Resultado Financeiro:** `R$ 884,66` investidos em Google Ads geraram `R$ 35.164,32` em serviços aprovados em 30 dias (quase R$ 40 por R$ 1 investido), parando de perder a demanda que já procurava a oficina.
+- **Arquitetura do Loop Fechado:**
+  1. **189 páginas por dor:** Uma página rápida para cada problema real pesquisado no Google, levando o cliente direto ao WhatsApp.
+  2. **Google Ads via API por prompt:** Impulsiona apenas buscas já validadas no orgânico e negativa concorrentes/cliques curiosos em tempo real.
+  3. **Atendimento IA no WhatsApp (Kadu / CoreAutoCRM):** Responde em segundos sem inventar preços, faz follow-up no dia seguinte e cria audiência própria no Status.
+  4. **Retorno de conversão:** Cada ordem de serviço (OS) aprovada volta como dado de conversão para o Google Ads otimizar para serviços pagos.
+
+---
+
 ## Serviços de Consultoria & Contratação
-- **Consultoria de Arquitetura & Otimização:** Diagnóstico de gargalos, redução de custos de nuvem e migração de no-code para microsserviços de alto desempenho.
-- **Perícia Técnica de 5 Minutos:** Análise forense em vídeo identificando atrasos de carregamento, consumo de recursos e perdas de conversão.
-- **Contratos Internacionais:** Disponível via Upwork ($35.00/hr) para projetos em escala global.
+- **Arquitetura & IA em Produção:** Diagnóstico de gargalos, migração de automações frágeis para microsserviços rápidos e implantação de agentes de IA determinísticos no WhatsApp.
+- **Diagnóstico Direto no WhatsApp:** Envio de 3 linhas sobre o cenário atual para avaliação franca em poucos minutos, sem papo de vendedor.
+- **Contratos Internacionais:** Disponível via Upwork ($35.00/hr) ou contratação direta para projetos globais.
 - **Contato Imediato:** WhatsApp `+55 (62) 99623-2227` ou e-mail `rogerio@rogeriomaciel.com.br`.
