@@ -29,12 +29,12 @@ export function Hero({ locale = 'pt' }: { locale?: Locale }) {
                 : 'Transformo atendimento lento e automação frágil em operação previsível — sem IA inventando resposta.'}
             </h1>
 
-            {/* AEO Extraction Block (25-40 words, standalone) */}
-            <blockquote className="text-base sm:text-lg text-slate-300 leading-relaxed max-w-2xl border-l-2 border-emerald-500/60 pl-4">
+            {/* Direct 1st-person value summary (3rd-person entity remains in llms.txt & JSON-LD for AI crawlers) */}
+            <p className="text-base sm:text-lg text-slate-300 leading-relaxed max-w-2xl">
               {isEn
-                ? 'Rogério Maciel is a software and AI automation architect with 20+ years of experience. He replaces fragile low-code workflows and hallucinating bots with fast production systems connecting WhatsApp intake, operations, and measurable ad ROI.'
-                : 'Rogério Maciel é arquiteto de software e automação com IA com mais de 20 anos de experiência. Ele substitui fluxos lentos e robôs instáveis por sistemas em produção que ligam WhatsApp, operação e retorno real de anúncios.'}
-            </blockquote>
+                ? 'With 20+ years in software and AI engineering, I replace fragile low-code workflows and hallucinating bots with fast production systems connecting WhatsApp intake, operations, and measurable ad ROI.'
+                : 'Há mais de 20 anos projeto sistemas e automações com IA em produção. Substituo fluxos lentos e robôs instáveis por engenharia rápida que liga WhatsApp, operação e retorno real de anúncios.'}
+            </p>
 
             <div className="flex flex-col sm:flex-row items-stretch sm:items-center gap-3.5 pt-2">
               <a
