@@ -15,46 +15,46 @@ export function HomeFiveSims({ locale = 'pt' }: { locale?: Locale }) {
     ? [
         {
           num: '01',
-          title: 'Slow Operations & Cloud Waste',
-          pain: 'Automations break during ad spikes, pages load slowly, or n8n workflows hit memory limits.',
-          action: 'See n8n → Fastify 5ms Architecture',
+          title: 'A website that brings zero leads',
+          pain: 'You paid for a site, yet people searching for your service on Google land on competitors — or bounce because pages load too slowly.',
+          action: 'See how fast pages capture demand',
           href: '/en/architecture/',
         },
         {
           num: '02',
-          title: 'WhatsApp AI Inventing Answers',
-          pain: 'Your bot hallucinates prices, loses context, or sends duplicate replies when clients send multiple messages.',
-          action: 'See 73-Workflow Deterministic AI',
+          title: 'Leads cooling down on WhatsApp',
+          pain: 'Quote requests wait because your team is busy — and you do not trust a generic chatbot that might invent prices or lose context.',
+          action: 'See controlled WhatsApp AI',
           href: '/en/ai-systems/',
         },
         {
           num: '03',
-          title: 'Blind Ad Spend & Slow Sales Intake',
-          pain: 'You pay for Meta Ads and leads, but cannot trace which clicks actually turned into fast replies and revenue.',
-          action: 'Explore All Live Systems & Cases',
+          title: 'Ad spend with no revenue visibility',
+          pain: 'You pay for ads every month and get click reports, but cannot trace which campaigns actually turned into fast replies and paid jobs.',
+          action: 'See live systems in production',
           href: '/en/cases/',
         },
       ]
     : [
         {
           num: '01',
-          title: 'Automação Travando & Site Lento',
-          pain: 'Seus fluxos no n8n caem quando o volume sobe, o site demora para abrir no celular ou a conta de nuvem dispara.',
-          action: 'Ver Arquitetura n8n → Fastify 5ms',
+          title: 'Site bonito que não traz ninguém',
+          pain: 'Você pagou por um site, mas quem procura o seu serviço no Google cai no concorrente — ou fecha a página porque demora para abrir.',
+          action: 'Ver como destravar busca no Google',
           href: '/pt/arquitetura/',
         },
         {
           num: '02',
-          title: 'IA no WhatsApp Inventando Resposta',
-          pain: 'Seu robô inventa preço, perde o fio da conversa ou responde duas vezes quando o cliente manda vários áudios.',
-          action: 'Ver IA Determinística (FSM)',
+          title: 'Cliente esfriando no WhatsApp',
+          pain: 'O orçamento chega e demora para ser respondido porque a equipe está ocupada — e você tem medo de colocar um robô que responda besteira.',
+          action: 'Ver IA que não inventa preço',
           href: '/pt/ia-em-producao/',
         },
         {
           num: '03',
-          title: 'Anúncio Sem Retorno Claro no Caixa',
-          pain: 'Você investe em tráfego pago, mas não sabe qual anúncio virou atendimento rápido no WhatsApp e venda fechada.',
-          action: 'Ver Sistemas Online & Cases Reais',
+          title: 'Anúncio caro sem saber o retorno',
+          pain: 'Você investe todo mês em tráfego pago, vê relatório de cliques, mas não sabe qual anúncio realmente virou serviço pago no caixa.',
+          action: 'Ver sistemas rodando ao vivo',
           href: '/pt/cases/',
         },
       ];
@@ -102,24 +102,15 @@ export function HomeFiveSims({ locale = 'pt' }: { locale?: Locale }) {
       {/* SIM 2: WHO IS BEHIND IT + RADICAL HONESTY */}
       <section className="py-14 border-b border-white/[0.08] bg-[#090D16]">
         <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
-          <div className="flex flex-col md:flex-row md:items-center justify-between gap-6 mb-8">
-            <div>
-              <p className="text-xs font-mono uppercase tracking-widest text-emerald-400">
-                {isEn ? 'Why Trust This Work' : 'Quem Está Por Trás'}
-              </p>
-              <h2 className="text-2xl sm:text-3xl font-bold text-white mt-1">
-                {isEn
-                  ? 'Not a weekend prompt wrapper. Two decades of real systems.'
-                  : 'Não é experimento de fim de semana. São 20+ anos em produção.'}
-              </h2>
-            </div>
-            <a
-              href={isEn ? '/en/about/' : '/pt/sobre/'}
-              className="text-sm font-mono text-emerald-400 hover:text-emerald-300 inline-flex items-center gap-1.5 whitespace-nowrap"
-            >
-              <span>{isEn ? 'Full Executive Timeline' : 'Ver Trajetória Completa'}</span>
-              <ArrowRightIcon className="w-4 h-4" />
-            </a>
+          <div className="mb-8">
+            <p className="text-xs font-mono uppercase tracking-widest text-emerald-400">
+              {isEn ? 'Why Trust This Work' : 'Quem Está Por Trás'}
+            </p>
+            <h2 className="text-2xl sm:text-3xl font-bold text-white mt-1">
+              {isEn
+                ? 'Not a weekend prompt wrapper. Two decades of real systems.'
+                : 'Não é experimento de fim de semana. São 20+ anos em produção.'}
+            </h2>
           </div>
 
           <div className="grid md:grid-cols-3 gap-6">
@@ -171,67 +162,144 @@ export function HomeFiveSims({ locale = 'pt' }: { locale?: Locale }) {
         </div>
       </section>
 
-      {/* REAL PROOF ON THE HOME: OFICINA KADOSH */}
+      {/* REAL PROOF ON THE HOME: OFICINA KADOSH (R$ 884,66 -> R$ 35.164,32 IN 30 DAYS) */}
       <section id="real-case" className="py-16 border-b border-white/[0.08] bg-[#07090E]">
-        <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 space-y-10">
+          {/* HEADER + HEADLINE RESULT */}
           <div className="grid lg:grid-cols-12 gap-8 items-center">
-            <div className="lg:col-span-7 space-y-5">
+            <div className="lg:col-span-7 space-y-3">
               <p className="text-xs font-mono uppercase tracking-widest text-emerald-400">
-                {isEn ? 'Real Production Proof' : 'Prova Real em Produção'}
+                {isEn
+                  ? 'Real Case • Oficina Kadosh • Last 30 Days'
+                  : 'Case Real • Oficina Kadosh • Últimos 30 Dias'}
               </p>
-              <h2 className="text-2xl sm:text-3xl font-bold text-white tracking-tight">
-                {t.kadoshSection.title}
+              <h2 className="text-2xl sm:text-4xl font-bold text-white tracking-tight leading-tight">
+                {isEn
+                  ? 'R$ 884.66 in ads turned into R$ 35,164.32 in approved services in 30 days.'
+                  : 'R$ 884,66 em anúncios viraram R$ 35.164,32 em serviços aprovados em 30 dias.'}
               </h2>
               <p className="text-sm sm:text-base text-slate-300 leading-relaxed">
                 {isEn
-                  ? 'Before: 9-second mobile page loads, rising ad costs, and leads cooling down waiting for manual replies. After: 0.38s load time, 120+ local Google pages, deterministic WhatsApp AI that never invents prices, and live garage-floor telemetry.'
-                  : 'Antes: site levando 9 segundos para abrir no celular, custo de anúncio subindo e orçamentos esfriando na fila do WhatsApp. Depois: abertura em 0.38s, 120+ páginas orgânicas no Google, IA determinística no WhatsApp que não inventa preço e painel de pátio ao vivo.'}
+                  ? 'Customers were already searching, but money leaked at every step: weak pages and leads waiting for the shop owner to crawl out from under a car to reply on WhatsApp. Instead of hiring three separate vendors, I built one connected machine.'
+                  : 'Já existia procura na cidade, mas o dinheiro vazava no caminho: página fraca e cliente esperando o dono da oficina sair debaixo do carro para responder no WhatsApp. Em vez de três fornecedores separados, conectei tudo em uma máquina só.'}
               </p>
-
-              <blockquote className="p-4 rounded-xl bg-white/[0.02] border border-white/[0.08] text-sm text-slate-300 italic">
-                {t.kadoshSection.socialProofQuote}
-              </blockquote>
-
-              <div className="flex flex-wrap items-center gap-4 pt-1 text-xs font-mono">
-                <a
-                  href="https://kadoshautomotiva.com.br"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="inline-flex items-center gap-1.5 text-emerald-400 hover:text-emerald-300"
-                >
-                  <span>kadoshautomotiva.com.br</span>
-                  <ExternalLinkIcon className="w-3.5 h-3.5" />
-                </a>
-                <a
-                  href="https://app.coreautocrm.com.br"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="inline-flex items-center gap-1.5 text-slate-300 hover:text-white"
-                >
-                  <span>app.coreautocrm.com.br</span>
-                  <ExternalLinkIcon className="w-3.5 h-3.5" />
-                </a>
-                <a
-                  href={isEn ? '/en/cases/' : '/pt/cases/'}
-                  className="inline-flex items-center gap-1.5 text-slate-400 hover:text-emerald-400"
-                >
-                  <span>{isEn ? 'See more live cases →' : 'Ver todos os cases →'}</span>
-                </a>
-              </div>
             </div>
 
-            <div className="lg:col-span-5 grid grid-cols-2 gap-4">
-              {t.kadoshSection.results.map((item) => (
-                <div
-                  key={item.label}
-                  className="p-5 rounded-xl bg-[#090D16] border border-white/[0.08] space-y-1.5"
-                >
-                  <div className="text-2xl sm:text-3xl font-bold font-mono text-emerald-400">
-                    {item.metric}
-                  </div>
-                  <div className="text-xs text-slate-400 leading-snug">{item.label}</div>
+            <div className="lg:col-span-5 grid grid-cols-2 gap-4 items-stretch">
+              <div className="p-5 rounded-xl bg-[#090D16] border border-white/[0.08] flex flex-col justify-between gap-2">
+                <div className="text-xs font-mono text-slate-400">
+                  {isEn ? 'Ad Spend (30d)' : 'Investido em Ads (30d)'}
                 </div>
-              ))}
+                <div className="text-xl xl:text-2xl font-bold font-mono text-slate-200 whitespace-nowrap">
+                  R$ 884,66
+                </div>
+              </div>
+              <div className="p-5 rounded-xl bg-[#090D16] border border-emerald-500/30 flex flex-col justify-between gap-2">
+                <div className="text-xs font-mono text-emerald-400">
+                  {isEn ? 'Billed Services (30d)' : 'Faturamento Gerado'}
+                </div>
+                <div className="text-xl xl:text-2xl font-bold font-mono text-emerald-400 whitespace-nowrap">
+                  R$ 35.164,32
+                </div>
+              </div>
+            </div>
+          </div>
+
+          {/* THE 4-PIECE CLOSED LOOP */}
+          <div className="grid sm:grid-cols-2 lg:grid-cols-4 gap-4">
+            <div className="p-5 rounded-xl bg-[#090D16] border border-white/[0.08] space-y-2">
+              <div className="text-xs font-mono text-emerald-400 font-bold">
+                {isEn ? '01 • 189 PAIN PAGES' : '01 • 189 PÁGINAS POR DOR'}
+              </div>
+              <h3 className="text-sm font-bold text-white">
+                {isEn ? 'Exact answer per search' : 'Resposta exata por busca'}
+              </h3>
+              <p className="text-xs sm:text-sm text-slate-400 leading-relaxed">
+                {isEn
+                  ? 'One dedicated page for each real problem drivers search on Google. Visitors land on their exact issue and enter WhatsApp ready to book.'
+                  : 'Uma página para cada problema que o motorista pesquisa no Google. Quem busca pelo defeito cai na página certa e entra no WhatsApp pronto para orçar.'}
+              </p>
+            </div>
+
+            <div className="p-5 rounded-xl bg-[#090D16] border border-white/[0.08] space-y-2">
+              <div className="text-xs font-mono text-emerald-400 font-bold">
+                {isEn ? '02 • ZERO-WASTE ADS' : '02 • ANÚNCIO SEM VAZAMENTO'}
+              </div>
+              <h3 className="text-sm font-bold text-white">
+                {isEn ? 'Only proven queries run' : 'Só anuncia o que dá retorno'}
+              </h3>
+              <p className="text-xs sm:text-sm text-slate-400 leading-relaxed">
+                {isEn
+                  ? 'Instead of guessing in the ad panel, automation promotes queries already proven by organic traffic and blocks competitor names and bad clicks.'
+                  : 'Sem chute no painel do Google: o sistema só impulsiona buscas já validadas no orgânico e corta na hora clique de curioso e nome de concorrente.'}
+              </p>
+            </div>
+
+            <div className="p-5 rounded-xl bg-[#090D16] border border-white/[0.08] space-y-2">
+              <div className="text-xs font-mono text-emerald-400 font-bold">
+                {isEn ? '03 • INSTANT TRIAGE' : '03 • ATENDIMENTO NA HORA'}
+              </div>
+              <h3 className="text-sm font-bold text-white">
+                {isEn ? 'Fast reply + follow-up' : 'Responde e faz follow-up'}
+              </h3>
+              <p className="text-xs sm:text-sm text-slate-400 leading-relaxed">
+                {isEn
+                  ? 'Our AI attendant replies immediately on WhatsApp, explains possibilities honestly without inventing prices, follows up next day, and grows free Status reach.'
+                  : 'A IA atende no WhatsApp na hora, explica hipóteses sem inventar preço, chama no dia seguinte quem não agendou e cria audiência própria no Status.'}
+              </p>
+            </div>
+
+            <div className="p-5 rounded-xl bg-[#090D16] border border-cyan-500/30 space-y-2">
+              <div className="text-xs font-mono text-cyan-400 font-bold">
+                {isEn ? '04 • CLOSED LOOP' : '04 • O LOOP DO LUCRO'}
+              </div>
+              <h3 className="text-sm font-bold text-white">
+                {isEn ? 'Paid jobs train Ads' : 'Serviço fecha e ensina o Ads'}
+              </h3>
+              <p className="text-xs sm:text-sm text-slate-400 leading-relaxed">
+                {isEn
+                  ? 'Every approved service order feeds back into Google Ads — so the algorithm stops chasing cheap clicks and hunts paying customers.'
+                  : 'Cada OS aprovada volta como dado de conversão para o Ads. O algoritmo para de buscar clique barato e aprende a trazer quem fecha serviço.'}
+              </p>
+            </div>
+          </div>
+
+          {/* HONEST CONTEXT + LIVE LINKS */}
+          <div className="p-5 rounded-xl bg-white/[0.02] border border-white/[0.08] flex flex-col md:flex-row md:items-center justify-between gap-4">
+            <p className="text-xs sm:text-sm text-slate-300 leading-relaxed max-w-3xl">
+              <strong className="text-emerald-400 font-mono">
+                {isEn ? 'Honest context (~R$ 40 per R$ 1 spent): ' : 'Contexto honesto (quase R$ 40 por R$ 1 investido): '}
+              </strong>
+              {isEn
+                ? 'The machine didn’t invent demand out of thin air — it stopped losing the customers who were already searching for the shop.'
+                : 'A máquina não inventou cliente do nada — ela parou de perder o cliente que já estava procurando a oficina.'}
+            </p>
+
+            <div className="flex flex-wrap items-center gap-4 text-xs font-mono shrink-0">
+              <a
+                href="https://kadoshautomotiva.com.br"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="inline-flex items-center gap-1.5 text-emerald-400 hover:text-emerald-300"
+              >
+                <span>kadoshautomotiva.com.br</span>
+                <ExternalLinkIcon className="w-3.5 h-3.5" />
+              </a>
+              <a
+                href="https://app.coreautocrm.com.br"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="inline-flex items-center gap-1.5 text-slate-300 hover:text-white"
+              >
+                <span>app.coreautocrm.com.br</span>
+                <ExternalLinkIcon className="w-3.5 h-3.5" />
+              </a>
+              <a
+                href={isEn ? '/en/cases/' : '/pt/cases/'}
+                className="inline-flex items-center gap-1.5 text-slate-400 hover:text-emerald-400"
+              >
+                <span>{isEn ? 'More cases →' : 'Mais cases →'}</span>
+              </a>
             </div>
           </div>
         </div>
@@ -242,15 +310,17 @@ export function HomeFiveSims({ locale = 'pt' }: { locale?: Locale }) {
         <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="max-w-2xl mb-10 space-y-2">
             <p className="text-xs font-mono uppercase tracking-widest text-emerald-400">
-              {isEn ? 'Choose Your Bottleneck' : 'Escolha o Seu Gargalo'}
+              {isEn ? 'Where Revenue Leaks' : 'Onde o Dinheiro Vaza'}
             </p>
             <h2 className="text-2xl sm:text-4xl font-bold text-white tracking-tight">
-              {isEn ? 'Where do you want to dive deeper?' : 'Qual parte você quer ver em detalhes?'}
+              {isEn
+                ? 'Which of these bottlenecks hurts your business today?'
+                : 'Qual desses três gargalos trava a sua empresa hoje?'}
             </h2>
             <p className="text-sm sm:text-base text-slate-400">
               {isEn
-                ? 'Pick the bottleneck that hurts most today to inspect the architecture diagrams, code, and live deployments.'
-                : 'Se quiser ver o código, os diagramas e os bastidores técnicos, escolha o gargalo abaixo:'}
+                ? 'Pick the area slowing down your sales to see how it is solved in practice:'
+                : 'Clique no ponto que mais pesa na sua operação para ver como eu resolvo na prática:'}
             </p>
           </div>
 
@@ -284,88 +354,93 @@ export function HomeFiveSims({ locale = 'pt' }: { locale?: Locale }) {
         <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 space-y-10">
           <div>
             <p className="text-xs font-mono uppercase tracking-widest text-emerald-400">
-              {isEn ? 'Cost of Inaction vs. Real Impact' : 'O Custo de Não Resolver vs. Impacto Real'}
+              {isEn ? 'Before vs. After in Business Terms' : 'O que Muda no Caixa da Empresa'}
             </p>
             <h2 className="text-2xl sm:text-3xl font-bold text-white mt-1">
-              {isEn ? 'What changes in practice (for business and engineering)' : 'O que muda na prática para o caixa e para a tecnologia'}
+              {isEn ? 'What changes in practice when the path stops leaking' : 'O que muda na prática quando o caminho para de vazar'}
             </h2>
           </div>
 
           <div className="grid md:grid-cols-3 gap-6">
             <div className="p-6 rounded-xl bg-[#090D16] border border-white/[0.08]">
               <div className="text-xs font-mono text-slate-400 mb-2">
-                {isEn ? 'Infrastructure Stability' : 'Estabilidade em Pico de Tráfego'}
+                {isEn ? 'Mobile Page Speed' : 'Velocidade no Celular'}
               </div>
               <div className="flex items-baseline gap-2 font-mono">
-                <span className="text-sm text-red-400 line-through">1.2 GB RAM</span>
+                <span className="text-sm text-red-400 line-through">9s</span>
                 <span className="text-slate-500">→</span>
-                <span className="text-2xl font-bold text-emerald-400">25 MB</span>
+                <span className="text-2xl font-bold text-emerald-400">0.38s</span>
               </div>
               <p className="text-xs text-slate-400 mt-2 leading-relaxed">
                 {isEn
-                  ? '126 workflows transpiled to Fastify + Bun. That means your operation stays up during ad spikes while cutting cloud bills.'
-                  : '126 fluxos transpilados para Fastify + Bun. Isso significa sistema firme no pico do anúncio e servidor custando menos.'}
+                  ? 'Pages open instantly on mobile. That means fewer paid clicks bouncing before reading your offer.'
+                  : 'Páginas que abrem na hora no celular. Isso significa menos gente fechando o site antes mesmo de ler sua oferta.'}
               </p>
             </div>
 
             <div className="p-6 rounded-xl bg-[#090D16] border border-white/[0.08]">
               <div className="text-xs font-mono text-slate-400 mb-2">
-                {isEn ? 'Response Speed' : 'Velocidade de Resposta'}
+                {isEn ? 'WhatsApp Response' : 'Atendimento no WhatsApp'}
               </div>
               <div className="flex items-baseline gap-2 font-mono">
-                <span className="text-sm text-red-400 line-through">~500 ms</span>
+                <span className="text-sm text-red-400 line-through">{isEn ? 'Waiting' : 'Fila'}</span>
                 <span className="text-slate-500">→</span>
-                <span className="text-2xl font-bold text-emerald-400">5 ms</span>
+                <span className="text-2xl font-bold text-emerald-400">{isEn ? 'Instant' : 'Na hora'}</span>
               </div>
               <p className="text-xs text-slate-400 mt-2 leading-relaxed">
                 {isEn
-                  ? '5.8x throughput verified. That means leads do not cool down waiting on slow pages or sluggish bots.'
-                  : '5.8x mais vazão comprovada. Isso significa cliente atendido na hora antes de clicar no concorrente.'}
+                  ? 'AI replies in seconds without inventing prices and follows up next day. No quote cools down in silence.'
+                  : 'IA responde em segundos sem inventar preço e faz follow-up no dia seguinte. Nenhum orçamento esfria no silêncio.'}
               </p>
             </div>
 
             <div className="p-6 rounded-xl bg-[#090D16] border border-white/[0.08]">
               <div className="text-xs font-mono text-slate-400 mb-2">
-                {isEn ? 'Revenue Accountability' : 'Controle do Dinheiro em Anúncios'}
+                {isEn ? 'Ad Spend Control' : 'Controle dos Anúncios'}
               </div>
               <div className="flex items-baseline gap-2 font-mono">
-                <span className="text-sm text-red-400 line-through">{isEn ? 'Blind Clicks' : 'Cliques Cegos'}</span>
+                <span className="text-sm text-red-400 line-through">{isEn ? 'Blind Clicks' : 'Cliques'}</span>
                 <span className="text-slate-500">→</span>
-                <span className="text-2xl font-bold text-cyan-400">Ad → P&amp;L</span>
+                <span className="text-2xl font-bold text-cyan-400">{isEn ? 'Paid Jobs' : 'OS no Caixa'}</span>
               </div>
               <p className="text-xs text-slate-400 mt-2 leading-relaxed">
                 {isEn
-                  ? 'Exact-second SLA + closed-loop attribution. That means knowing which ad generated fast replies and profit.'
-                  : 'SLA ao segundo + rastreamento ponta a ponta. Isso significa saber exatamente qual anúncio deu lucro.'}
+                  ? 'Every closed sale feeds back into Google Ads — so campaigns optimize for paying customers instead of curious clicks.'
+                  : 'Cada venda fechada volta como dado para o Google Ads parar de trazer curioso e buscar quem realmente paga.'}
               </p>
             </div>
           </div>
 
-          {/* Concise Comparison Table (AEO / GEO + Decision Clarity) */}
+          {/* Concise Comparison Table (Human Language) */}
           <div className="overflow-x-auto rounded-xl border border-white/[0.08] bg-[#090D16]">
             <table className="w-full text-left text-xs sm:text-sm">
               <thead className="border-b border-white/[0.08] text-slate-300 font-mono bg-white/[0.02]">
                 <tr>
-                  <th className="p-4">{isEn ? 'Criteria' : 'Critério'}</th>
-                  <th className="p-4">{isEn ? 'Generic Setup / Agency' : 'Operação Comum / Agência'}</th>
-                  <th className="p-4 text-emerald-400">{isEn ? 'Rogério Maciel Engineering' : 'Engenharia Rogério Maciel'}</th>
+                  <th className="p-4">{isEn ? 'Area' : 'Frente'}</th>
+                  <th className="p-4">{isEn ? 'Typical Setup / Agency' : 'Operação Comum / Agência'}</th>
+                  <th className="p-4 text-emerald-400">{isEn ? 'Connected Machine' : 'Máquina Conectada'}</th>
                 </tr>
               </thead>
               <tbody className="divide-y divide-white/[0.06] text-slate-300">
                 <tr>
-                  <td className="p-4 font-medium text-white">{isEn ? 'WhatsApp AI' : 'IA no WhatsApp'}</td>
-                  <td className="p-4 text-slate-400">{isEn ? 'Loose prompt; invents prices or repeats replies' : 'Prompt solto; inventa preço ou duplica resposta'}</td>
-                  <td className="p-4 text-emerald-300">{isEn ? 'Deterministic FSM + atomic locks' : 'Máquina de Estados (FSM) + travas rígidas'}</td>
+                  <td className="p-4 font-medium text-white">{isEn ? 'Site & Google' : 'Site e Google'}</td>
+                  <td className="p-4 text-slate-400">{isEn ? 'Generic site that never shows up in searches' : 'Site genérico que não aparece nas buscas locais'}</td>
+                  <td className="p-4 text-emerald-300">{isEn ? 'Fast pages built for each problem clients search' : 'Páginas rápidas feitas para cada dor que o cliente pesquisa'}</td>
                 </tr>
                 <tr>
-                  <td className="p-4 font-medium text-white">{isEn ? 'Load & Scale' : 'Carga e Escala'}</td>
-                  <td className="p-4 text-slate-400">{isEn ? 'Heavy low-code / CMS crashes under traffic' : 'Low-code ou CMS pesado cai em pico de anúncio'}</td>
-                  <td className="p-4 text-emerald-300">{isEn ? 'Compiled Fastify/Bun + sub-second SSG' : 'Fastify/Bun compilado + páginas < 0.5s'}</td>
+                  <td className="p-4 font-medium text-white">{isEn ? 'WhatsApp AI' : 'Atendimento WhatsApp'}</td>
+                  <td className="p-4 text-slate-400">{isEn ? 'Slow manual replies or bots that invent info' : 'Demora para responder ou robô que inventa informação'}</td>
+                  <td className="p-4 text-emerald-300">{isEn ? 'Instant reply following strict business rules + follow-up' : 'Resposta imediata com regras rígidas do negócio + follow-up'}</td>
                 </tr>
                 <tr>
-                  <td className="p-4 font-medium text-white">{isEn ? 'Best Fit' : 'Quando NÃO contratar'}</td>
-                  <td className="p-4 text-slate-400">{isEn ? 'Quick, cheap visual site in 24h' : 'Site institucional genérico só para constar'}</td>
-                  <td className="p-4 text-slate-300">{isEn ? 'When you need reliability, speed, and ROI tracking' : 'Ideal quando lentidão e erro já estão custando vendas'}</td>
+                  <td className="p-4 font-medium text-white">{isEn ? 'Paid Ads' : 'Anúncios (Google / Meta)'}</td>
+                  <td className="p-4 text-slate-400">{isEn ? 'Click reports with no visibility into actual sales' : 'Relatório de cliques sem saber o que virou venda'}</td>
+                  <td className="p-4 text-emerald-300">{isEn ? 'Ad spend guided by organic proof and closed sales' : 'Verba guiada pelo orgânico e ligada ao faturamento real'}</td>
+                </tr>
+                <tr>
+                  <td className="p-4 font-medium text-white">{isEn ? 'Best Fit' : 'Quando faz sentido'}</td>
+                  <td className="p-4 text-slate-400">{isEn ? 'Just need a cheap online business card' : 'Só quer um cartão de visitas online barato'}</td>
+                  <td className="p-4 text-slate-300">{isEn ? 'When slow intake and leaks are already costing sales' : 'Quando você quer parar de perder vendas que já estão batendo à porta'}</td>
                 </tr>
               </tbody>
             </table>

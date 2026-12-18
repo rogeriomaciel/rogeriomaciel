@@ -10,17 +10,15 @@ export function Navbar({ locale = 'pt' }: { locale?: Locale }) {
 
   const navLinks = isEn
     ? [
-        { label: 'Architecture', href: '/en/architecture/' },
+        { label: 'About', href: '/en/about/' },
         { label: 'AI', href: '/en/ai-systems/' },
         { label: 'Cases', href: '/en/cases/' },
-        { label: 'About', href: '/en/about/' },
         { label: 'Catalog', href: '/en/solutions/' },
       ]
     : [
-        { label: 'Arquitetura', href: '/pt/arquitetura/' },
+        { label: 'Sobre', href: '/pt/sobre/' },
         { label: 'IA', href: '/pt/ia-em-producao/' },
         { label: 'Cases', href: '/pt/cases/' },
-        { label: 'Sobre', href: '/pt/sobre/' },
         { label: 'Catálogo', href: '/solucoes/' },
       ];
 
