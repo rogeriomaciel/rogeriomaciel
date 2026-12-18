@@ -24,13 +24,13 @@ export function Navbar({ locale = 'pt' }: { locale?: Locale }) {
         { label: 'Catálogo', href: '/solucoes/' },
       ];
 
-  const primaryCtaHref = isEn
-    ? `mailto:${t.profile.email}?subject=${encodeURIComponent('Architecture / AI Engineering Inquiry')}`
-    : `https://wa.me/${t.profile.whatsappDigits}?text=${encodeURIComponent(
-        'Olá Rogério! Vi seu site e quero conversar sobre arquitetura / automação para a minha empresa.'
-      )}`;
+  const primaryCtaHref = `https://wa.me/${t.profile.whatsappDigits}?text=${encodeURIComponent(
+    isEn
+      ? 'Hello Rogério! I saw your site and would like to discuss my current architecture / AI bottleneck.'
+      : 'Olá Rogério! Vi seu site e quero conversar sobre arquitetura / automação para a minha empresa.'
+  )}`;
 
-  const primaryCtaLabel = isEn ? 'Get in Touch' : 'Falar no WhatsApp';
+  const primaryCtaLabel = isEn ? 'Chat on WhatsApp' : 'Falar no WhatsApp';
 
   return (
     <header className="fixed top-0 left-0 right-0 z-50 glass-nav transition-all duration-300">
@@ -113,8 +113,8 @@ export function Navbar({ locale = 'pt' }: { locale?: Locale }) {
           {/* Primary CTA */}
           <a
             href={primaryCtaHref}
-            target={isEn ? undefined : '_blank'}
-            rel={isEn ? undefined : 'noopener noreferrer'}
+            target="_blank"
+            rel="noopener noreferrer"
             className="hidden sm:inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-emerald-500 hover:bg-emerald-400 text-slate-950 text-xs font-bold font-mono tracking-wider transition-all duration-200 active:scale-[0.98]"
           >
             <span>{primaryCtaLabel}</span>
@@ -170,8 +170,8 @@ export function Navbar({ locale = 'pt' }: { locale?: Locale }) {
           <div className="pt-2">
             <a
               href={primaryCtaHref}
-              target={isEn ? undefined : '_blank'}
-              rel={isEn ? undefined : 'noopener noreferrer'}
+              target="_blank"
+              rel="noopener noreferrer"
               onClick={() => setMobileMenuOpen(false)}
               className="w-full inline-flex items-center justify-center gap-2 px-4 py-3 rounded-lg bg-emerald-500 text-slate-950 text-sm font-bold font-mono"
             >
